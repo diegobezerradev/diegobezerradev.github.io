@@ -3,306 +3,312 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SYMO — Política de Privacidade / Privacy Policy</title>
-  <style>
-    :root {
-      --bg: #0a0e16;
-      --card: #121826;
-      --border: #22304a;
-      --text: #e6edf7;
-      --muted: #9aa7bd;
-      --accent: #f5b942;
-      --cyan: #38bdf8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top, #131d31 0%, var(--bg) 55%);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 24px 16px 64px;
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 18px;
-      margin-bottom: 24px;
-    }
-    h1 {
-      margin: 0;
-      font-size: 1.6rem;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-    }
-    .lang-tabs {
-      display: flex;
-      gap: 8px;
-    }
-    .lang-tabs button {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .lang-tabs button.active {
-      background: var(--accent);
-      color: #0a0e16;
-      border-color: var(--accent);
-    }
-    h2 {
-      color: var(--cyan);
-      font-size: 1.12rem;
-      margin-top: 24px;
-      margin-bottom: 8px;
-    }
-    p, li { color: var(--text); }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
-    a { color: var(--cyan); }
-    .section { display: none; }
-    .section.active { display: block; }
-    footer {
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-  </style>
+  <title>SYMO — Política de privacidade</title>
+  <meta name="description" content="Política de privacidade oficial do aplicativo SYMO (io.github.diegobezerradev.symo) em português, inglês e espanhol." />
+  <link rel="icon" type="image/webp" href="assets/icon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div>
-        <h1>SYMO</h1>
-        <div class="meta">io.github.diegobezerradev.symo</div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Diego Bezerra — início">
+        <span class="pip-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Diego Bezerra</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./">SYMO</a>
+        <a class="nav-link" href="privacy-policy.html" aria-current="page">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:dsouzaduarte@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="policy-shell">
+    <div class="wrap">
+      <div class="policy-grid">
+        <aside class="policy-aside">
+          <div class="app-identity">
+            <img class="app-icon app-icon-sm" src="assets/icon.webp" alt="Ícone do SYMO" width="40" height="40" />
+            <div style="min-width: 0;">
+              <div style="font-size: 15px; font-weight: 500; color: var(--text);">SYMO</div>
+              <div class="meta-label" style="font-size: 11px; white-space: nowrap;">io.github.diegobezerradev.symo</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="meta-label" style="margin-bottom: 8px;" id="lang-heading">Idioma</div>
+            <div class="lang-switch" role="tablist" aria-label="Idioma da política">
+              <button type="button" role="tab" aria-selected="true" data-lang="pt">PT-BR</button>
+              <button type="button" role="tab" aria-selected="false" data-lang="en">EN</button>
+              <button type="button" role="tab" aria-selected="false" data-lang="es">ES</button>
+            </div>
+          </div>
+
+          <nav aria-label="Seções do documento">
+            <div class="meta-label" style="margin-bottom: 8px;" id="toc-heading">Seções</div>
+            <ul class="toc-list" id="toc-list"></ul>
+          </nav>
+
+          <div>
+            <a class="text-link" id="back-symo-link" href="./">Voltar para o SYMO</a>
+          </div>
+        </aside>
+
+        <div>
+          <!-- PT-BR -->
+          <article id="lang-pt" class="policy-article active" lang="pt-BR">
+            <h1>Política de privacidade</h1>
+            <p class="meta-label" style="margin-bottom: 24px;">Última atualização · 02 de dezembro de 2026</p>
+            <p>
+              O aplicativo <strong>SYMO</strong> (<code>io.github.diegobezerradev.symo</code>), desenvolvido por
+              <strong>Diego Bezerra</strong>, respeita a sua privacidade. Esta política explica quais dados são
+              utilizados ao jogar SYMO no Android.
+            </p>
+
+            <h2 id="pt-1">1. Dados armazenados localmente</h2>
+            <p>
+              SYMO não exige cadastro, login ou conta. Seus recordes por modo de jogo, sequência diária (streak),
+              preferências de idioma, tema, pacote de som, áudio e status <strong>SYMO PRO</strong> são armazenados
+              localmente no seu dispositivo (e opcionalmente sincronizados pelo Backup Automático do Android, caso
+              ativado nas configurações do aparelho).
+            </p>
+
+            <h2 id="pt-2">2. Anúncios (Google AdMob)</h2>
+            <p>
+              SYMO exibe anúncios premiados opcionais ("Continuar (AD)") fornecidos pelo <strong>Google AdMob</strong>.
+              Para exibir anúncios e prevenir fraudes, o Google Mobile Ads SDK pode coletar identificadores de
+              dispositivo (como o ID de Publicidade do Android), endereço IP aproximado, informações de diagnóstico
+              e interações com anúncios.
+            </p>
+            <p>
+              Usuários no Espaço Econômico Europeu (EEE), Reino Unido e Suíça verão um formulário de consentimento
+              (Google UMP) antes do carregamento de anúncios. Você pode redefinir ou limitar o ID de Publicidade nas
+              configurações do Android em Configurações → Google → Anúncios.
+            </p>
+            <p>
+              Saiba mais em:
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de apps parceiros</a>.
+            </p>
+
+            <h2 id="pt-3">3. Compras no app (Google Play Billing)</h2>
+            <p>
+              A compra única <strong>SYMO PRO</strong> (<code>symo_pro</code>) é processada exclusivamente pelo
+              <strong>Google Play</strong>. O desenvolvedor não tem acesso a dados de cartão de crédito ou informações
+              bancárias. O aplicativo consulta o Google Play apenas para validar e restaurar o desbloqueio PRO.
+            </p>
+
+            <h2 id="pt-4">4. Compartilhamento</h2>
+            <p>
+              O botão "Enviar / Compartilhar" utiliza o menu de compartilhamento nativo do Android para enviar texto
+              simples com sua pontuação apenas para o aplicativo que você escolher.
+            </p>
+
+            <h2 id="pt-5">5. Privacidade de crianças</h2>
+            <p>
+              SYMO é um jogo casual voltado ao público geral e não coleta intencionalmente informações pessoais
+              identificáveis de crianças menores de 13 anos.
+            </p>
+
+            <h2 id="pt-6">6. Exclusão de dados e contato</h2>
+            <p>
+              Como não mantemos servidores próprios com dados pessoais, basta desinstalar o aplicativo ou limpar os
+              dados do app nas configurações do Android para apagar seu progresso local. Em caso de dúvidas sobre esta
+              política, entre em contato pelo e-mail:
+              <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
+            </p>
+          </article>
+
+          <!-- EN -->
+          <article id="lang-en" class="policy-article" lang="en">
+            <h1>Privacy policy</h1>
+            <p class="meta-label" style="margin-bottom: 24px;">Last updated · December 2, 2026</p>
+            <p>
+              The <strong>SYMO</strong> mobile app (<code>io.github.diegobezerradev.symo</code>), developed by
+              <strong>Diego Bezerra</strong>, respects your privacy. This policy explains what data is processed
+              when you play SYMO on Android.
+            </p>
+
+            <h2 id="en-1">1. Locally stored data</h2>
+            <p>
+              SYMO does not require account registration or login. Your high scores, daily streak, language, visual
+              theme, sound pack, mute preferences, and <strong>SYMO PRO</strong> status are saved locally on your
+              device (and may be backed up via Android Auto Backup if enabled in your device settings).
+            </p>
+
+            <h2 id="en-2">2. Advertising (Google AdMob)</h2>
+            <p>
+              SYMO offers optional rewarded video ads ("Continue (AD)") powered by <strong>Google AdMob</strong>.
+              To deliver ads and prevent fraud, the Google Mobile Ads SDK may collect device identifiers (such as
+              the Android Advertising ID), approximate IP-based location, diagnostics, and ad interaction events.
+            </p>
+            <p>
+              Users in the EEA, UK, and Switzerland are presented with a consent dialog (Google UMP) before ads are
+              requested. You can reset or opt out of personalized ads in Android under
+              Settings → Google → Ads.
+            </p>
+            <p>
+              Learn more:
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>.
+            </p>
+
+            <h2 id="en-3">3. In-app purchases (Google Play Billing)</h2>
+            <p>
+              The optional one-time <strong>SYMO PRO</strong> upgrade (<code>symo_pro</code>) is processed entirely
+              by <strong>Google Play</strong>. The developer never receives your payment or credit card details.
+              SYMO only queries Google Play to verify and restore your PRO entitlement.
+            </p>
+
+            <h2 id="en-4">4. Sharing</h2>
+            <p>
+              The "Share" button opens the standard Android share sheet with plain-text score details sent only to
+              the destination app you choose.
+            </p>
+
+            <h2 id="en-5">5. Children's privacy</h2>
+            <p>
+              SYMO is designed for a general audience and does not knowingly collect personally identifiable
+              information from children under 13.
+            </p>
+
+            <h2 id="en-6">6. Data deletion and contact</h2>
+            <p>
+              Because we do not operate backend servers storing personal user profiles, uninstalling the app or
+              clearing app storage in Android settings removes all local game data. For privacy questions, contact:
+              <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
+            </p>
+          </article>
+
+          <!-- ES -->
+          <article id="lang-es" class="policy-article" lang="es">
+            <h1>Política de privacidad</h1>
+            <p class="meta-label" style="margin-bottom: 24px;">Última actualización · 2 de diciembre de 2026</p>
+            <p>
+              La aplicación <strong>SYMO</strong> (<code>io.github.diegobezerradev.symo</code>), desarrollada por
+              <strong>Diego Bezerra</strong>, respeta tu privacidad. Esta política describe qué datos se procesan
+              al jugar SYMO en Android.
+            </p>
+
+            <h2 id="es-1">1. Datos almacenados localmente</h2>
+            <p>
+              SYMO no requiere registro ni inicio de sesión. Tus récords, racha diaria, idioma, tema visual, paquete
+              de sonido, ajustes de audio y estado <strong>SYMO PRO</strong> se guardan localmente en tu dispositivo
+              (y opcionalmente mediante la copia de seguridad automática de Android si está activada).
+            </p>
+
+            <h2 id="es-2">2. Publicidad (Google AdMob)</h2>
+            <p>
+              SYMO ofrece anuncios bonificados opcionales ("Seguir (AD)") a través de <strong>Google AdMob</strong>.
+              Para mostrar anuncios y prevenir fraudes, el SDK de Google Mobile Ads puede recopilar identificadores
+              del dispositivo (como el ID de publicidad de Android), ubicación aproximada por IP, diagnósticos e
+              interacciones con anuncios.
+            </p>
+            <p>
+              Los usuarios en el EEE, Reino Unido y Suiza verán un diálogo de consentimiento (Google UMP) antes de
+              solicitar anuncios. Puedes restablecer o desactivar la personalización en Android desde
+              Ajustes → Google → Anuncios.
+            </p>
+            <p>
+              Más información:
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cómo utiliza Google la información de apps asociadas</a>.
+            </p>
+
+            <h2 id="es-3">3. Compras integradas (Google Play Billing)</h2>
+            <p>
+              La compra única <strong>SYMO PRO</strong> (<code>symo_pro</code>) es procesada exclusivamente por
+              <strong>Google Play</strong>. El desarrollador no accede a datos de pago ni tarjetas. La app solo
+              consulta a Google Play para verificar y restaurar el acceso PRO.
+            </p>
+
+            <h2 id="es-4">4. Compartir resultados</h2>
+            <p>
+              El botón "Enviar" utiliza la hoja de compartir nativa de Android para enviar texto sin formato con tu
+              puntuación únicamente a la aplicación que elijas.
+            </p>
+
+            <h2 id="es-5">5. Privacidad infantil</h2>
+            <p>
+              SYMO está dirigido al público general y no recopila intencionadamente datos personales identificables
+              de menores de 13 años.
+            </p>
+
+            <h2 id="es-6">6. Eliminación de datos y contacto</h2>
+            <p>
+              Dado que no almacenamos datos personales en servidores propios, puedes eliminar todo tu progreso local
+              desinstalando la app o borrando sus datos en los ajustes de Android. Para consultas, escribe a:
+              <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
+            </p>
+          </article>
+        </div>
       </div>
-      <div class="lang-tabs" role="tablist">
-        <button type="button" class="active" onclick="setLang('pt')">PT-BR</button>
-        <button type="button" onclick="setLang('en')">EN</button>
-        <button type="button" onclick="setLang('es')">ES</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 SYMO — Diego Bezerra</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="./">SYMO</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:dsouzaduarte@gmail.com">Suporte</a>
       </div>
-    </header>
-
-    <!-- PT-BR -->
-    <article id="lang-pt" class="section active">
-      <h2>Política de Privacidade</h2>
-      <p class="meta">Última atualização: 02 de dezembro de 2026</p>
-      <p>
-        O aplicativo <strong>SYMO</strong> (<code>io.github.diegobezerradev.symo</code>), desenvolvido por
-        <strong>Diego Bezerra</strong>, respeita a sua privacidade. Esta política explica quais dados são
-        utilizados ao jogar SYMO no Android.
-      </p>
-
-      <h2>1. Dados armazenados localmente</h2>
-      <p>
-        SYMO não exige cadastro, login ou conta. Seus recordes por modo de jogo, sequência diária (<em>streak</em>),
-        preferências de idioma, tema, pacote de som, áudio e status <strong>SYMO PRO</strong> são armazenados
-        localmente no seu dispositivo (e opcionalmente sincronizados pelo Backup Automático do Android, caso
-        ativado nas configurações do aparelho).
-      </p>
-
-      <h2>2. Anúncios (Google AdMob)</h2>
-      <p>
-        SYMO exibe anúncios premiados opcionais ("Continuar (AD)") fornecidos pelo <strong>Google AdMob</strong>.
-        Para exibir anúncios e prevenir fraudes, o Google Mobile Ads SDK pode coletar identificadores de
-        dispositivo (como o ID de Publicidade do Android), endereço IP aproximado, informações de diagnóstico
-        e interações com anúncios.
-      </p>
-      <p>
-        Usuários no Espaço Econômico Europeu (EEE), Reino Unido e Suíça verão um formulário de consentimento
-        (Google UMP) antes do carregamento de anúncios. Você pode redefinir ou limitar o ID de Publicidade nas
-        configurações do Android em <em>Configurações → Google → Anúncios</em>.
-      </p>
-      <p>
-        Saiba mais em:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de apps parceiros</a>.
-      </p>
-
-      <h2>3. Compras no App (Google Play Billing)</h2>
-      <p>
-        A compra única <strong>SYMO PRO</strong> (<code>symo_pro</code>) é processada exclusivamente pelo
-        <strong>Google Play</strong>. O desenvolvedor não tem acesso a dados de cartão de crédito ou informações
-        bancárias. O aplicativo consulta o Google Play apenas para validar e restaurar o desbloqueio PRO.
-      </p>
-
-      <h2>4. Compartilhamento</h2>
-      <p>
-        O botão "Enviar / Compartilhar" utiliza o menu de compartilhamento nativo do Android para enviar texto
-        simples com sua pontuação apenas para o aplicativo que você escolher.
-      </p>
-
-      <h2>5. Privacidade de crianças</h2>
-      <p>
-        SYMO é um jogo casual voltado ao público geral e não coleta intencionalmente informações pessoais
-        identificáveis de crianças menores de 13 anos.
-      </p>
-
-      <h2>6. Exclusão de dados e contato</h2>
-      <p>
-        Como não mantemos servidores próprios com dados pessoais, basta desinstalar o aplicativo ou limpar os
-        dados do app nas configurações do Android para apagar seu progresso local. Em caso de dúvidas sobre esta
-        política, entre em contato pelo e-mail:
-        <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
-      </p>
-    </article>
-
-    <!-- EN -->
-    <article id="lang-en" class="section">
-      <h2>Privacy Policy</h2>
-      <p class="meta">Last updated: December 2, 2026</p>
-      <p>
-        The <strong>SYMO</strong> mobile app (<code>io.github.diegobezerradev.symo</code>), developed by
-        <strong>Diego Bezerra</strong>, respects your privacy. This policy explains what data is processed
-        when you play SYMO on Android.
-      </p>
-
-      <h2>1. Locally Stored Data</h2>
-      <p>
-        SYMO does not require account registration or login. Your high scores, daily streak, language, visual
-        theme, sound pack, mute preferences, and <strong>SYMO PRO</strong> status are saved locally on your
-        device (and may be backed up via Android Auto Backup if enabled in your device settings).
-      </p>
-
-      <h2>2. Advertising (Google AdMob)</h2>
-      <p>
-        SYMO offers optional rewarded video ads ("Continue (AD)") powered by <strong>Google AdMob</strong>.
-        To deliver ads and prevent fraud, the Google Mobile Ads SDK may collect device identifiers (such as
-        the Android Advertising ID), approximate IP-based location, diagnostics, and ad interaction events.
-      </p>
-      <p>
-        Users in the EEA, UK, and Switzerland are presented with a consent dialog (Google UMP) before ads are
-        requested. You can reset or opt out of personalized ads in Android under
-        <em>Settings → Google → Ads</em>.
-      </p>
-      <p>
-        Learn more:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>.
-      </p>
-
-      <h2>3. In-App Purchases (Google Play Billing)</h2>
-      <p>
-        The optional one-time <strong>SYMO PRO</strong> upgrade (<code>symo_pro</code>) is processed entirely
-        by <strong>Google Play</strong>. The developer never receives your payment or credit card details.
-        SYMO only queries Google Play to verify and restore your PRO entitlement.
-      </p>
-
-      <h2>4. Sharing</h2>
-      <p>
-        The "Share" button opens the standard Android share sheet with plain-text score details sent only to
-        the destination app you choose.
-      </p>
-
-      <h2>5. Children's Privacy</h2>
-      <p>
-        SYMO is designed for a general audience and does not knowingly collect personally identifiable
-        information from children under 13.
-      </p>
-
-      <h2>6. Data Deletion &amp; Contact</h2>
-      <p>
-        Because we do not operate backend servers storing personal user profiles, uninstalling the app or
-        clearing app storage in Android settings removes all local game data. For privacy questions, contact:
-        <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
-      </p>
-    </article>
-
-    <!-- ES -->
-    <article id="lang-es" class="section">
-      <h2>Política de Privacidad</h2>
-      <p class="meta">Última actualización: 2 de diciembre de 2026</p>
-      <p>
-        La aplicación <strong>SYMO</strong> (<code>io.github.diegobezerradev.symo</code>), desarrollada por
-        <strong>Diego Bezerra</strong>, respeta tu privacidad. Esta política describe qué datos se procesan
-        al jugar SYMO en Android.
-      </p>
-
-      <h2>1. Datos almacenados localmente</h2>
-      <p>
-        SYMO no requiere registro ni inicio de sesión. Tus récords, racha diaria, idioma, tema visual, paquete
-        de sonido, ajustes de audio y estado <strong>SYMO PRO</strong> se guardan localmente en tu dispositivo
-        (y opcionalmente mediante la copia de seguridad automática de Android si está activada).
-      </p>
-
-      <h2>2. Publicidad (Google AdMob)</h2>
-      <p>
-        SYMO ofrece anuncios bonificados opcionales ("Seguir (AD)") a través de <strong>Google AdMob</strong>.
-        Para mostrar anuncios y prevenir fraudes, el SDK de Google Mobile Ads puede recopilar identificadores
-        del dispositivo (como el ID de publicidad de Android), ubicación aproximada por IP, diagnósticos e
-        interacciones con anuncios.
-      </p>
-      <p>
-        Los usuarios en el EEE, Reino Unido y Suiza verán un diálogo de consentimiento (Google UMP) antes de
-        solicitar anuncios. Puedes restablecer o desactivar la personalización en Android desde
-        <em>Ajustes → Google → Anuncios</em>.
-      </p>
-      <p>
-        Más información:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cómo utiliza Google la información de apps asociadas</a>.
-      </p>
-
-      <h2>3. Compras integradas (Google Play Billing)</h2>
-      <p>
-        La compra única <strong>SYMO PRO</strong> (<code>symo_pro</code>) es procesada exclusivamente por
-        <strong>Google Play</strong>. El desarrollador no accede a datos de pago ni tarjetas. La app solo
-        consulta a Google Play para verificar y restaurar el acceso PRO.
-      </p>
-
-      <h2>4. Compartir resultados</h2>
-      <p>
-        El botón "Enviar" utiliza la hoja de compartir nativa de Android para enviar texto sin formato con tu
-        puntuación únicamente a la aplicación que elijas.
-      </p>
-
-      <h2>5. Privacidad infantil</h2>
-      <p>
-        SYMO está dirigido al público general y no recopila intencionadamente datos personales identificables
-        de menores de 13 años.
-      </p>
-
-      <h2>6. Eliminación de datos y contacto</h2>
-      <p>
-        Dado que no almacenamos datos personales en servidores propios, puedes eliminar todo tu progreso local
-        desinstalando la app o borrando sus datos en los ajustes de Android. Para consultas, escribe a:
-        <a href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>.
-      </p>
-    </article>
-
-    <footer>
-      &copy; 2026 SYMO — Diego Bezerra
-    </footer>
-  </div>
+    </div>
+  </footer>
 
   <script>
-    function setLang(lang) {
-      document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
-      document.querySelectorAll('.lang-tabs button').forEach(btn => btn.classList.remove('active'));
-      document.getElementById('lang-' + lang).classList.add('active');
-      const idx = { pt: 0, en: 1, es: 2 }[lang] ?? 0;
-      document.querySelectorAll('.lang-tabs button')[idx].classList.add('active');
-    }
-    const nav = (navigator.language || '').toLowerCase();
-    if (nav.startsWith('es')) setLang('es');
-    else if (!nav.startsWith('pt')) setLang('en');
+    (() => {
+      const buttons = Array.from(document.querySelectorAll('.lang-switch button'));
+      const articles = Array.from(document.querySelectorAll('.policy-article'));
+      const tocList = document.getElementById('toc-list');
+      const tocHeading = document.getElementById('toc-heading');
+      const langHeading = document.getElementById('lang-heading');
+      const backLink = document.getElementById('back-symo-link');
+      const labelsMap = {
+        pt: { toc: 'Seções', lang: 'Idioma', back: 'Voltar para o SYMO' },
+        en: { toc: 'Sections', lang: 'Language', back: 'Back to SYMO' },
+        es: { toc: 'Secciones', lang: 'Idioma', back: 'Volver a SYMO' }
+      };
+
+      function buildToc(article) {
+        tocList.innerHTML = '';
+        article.querySelectorAll('h2').forEach((h2) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = '#' + h2.id;
+          a.textContent = h2.textContent;
+          li.appendChild(a);
+          tocList.appendChild(li);
+        });
+      }
+
+      function setLang(lang) {
+        const target = document.getElementById('lang-' + lang) || document.getElementById('lang-pt');
+        const copy = labelsMap[lang] || labelsMap.pt;
+        articles.forEach((a) => a.classList.toggle('active', a === target));
+        buttons.forEach((btn) => btn.setAttribute('aria-selected', String(btn.dataset.lang === lang)));
+        tocHeading.textContent = copy.toc;
+        langHeading.textContent = copy.lang;
+        backLink.textContent = copy.back;
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+        buildToc(target);
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => setLang(btn.dataset.lang));
+      });
+
+      const nav = (navigator.language || '').toLowerCase();
+      if (nav.startsWith('es')) setLang('es');
+      else if (nav.startsWith('pt')) setLang('pt');
+      else setLang('en');
+    })();
   </script>
 </body>
 </html>

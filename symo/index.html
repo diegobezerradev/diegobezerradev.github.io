@@ -3,85 +3,354 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SYMO — Memória, Ritmo e Luz</title>
-  <style>
-    :root {
-      --bg: #0a0e16;
-      --card: #121826;
-      --border: #22304a;
-      --text: #e6edf7;
-      --muted: #9aa7bd;
-      --accent: #f5b942;
-      --cyan: #38bdf8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top, #131d31 0%, var(--bg) 60%);
-      color: var(--text);
-      padding: 24px 16px;
-    }
-    main {
-      max-width: 600px;
-      width: 100%;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px 24px;
-      text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 2.2rem;
-      letter-spacing: 0.14em;
-      color: var(--accent);
-    }
-    p { color: var(--muted); line-height: 1.6; }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 24px;
-    }
-    a.btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-    a.btn.primary {
-      background: var(--accent);
-      color: #0a0e16;
-      border-color: var(--accent);
-    }
-    .meta {
-      margin-top: 24px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-  </style>
+  <title>SYMO — Memória, ritmo e luz para Android</title>
+  <meta name="description" content="SYMO é um jogo Android de memória, ritmo e luz com 6 modos de jogo, 5 temas visuais, 4 pacotes de som e suporte a PT-BR, EN e ES." />
+  <link rel="icon" type="image/webp" href="assets/icon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
-  <main>
-    <h1>SYMO</h1>
-    <p>
-      Jogo arcade neon de memória, ritmo e luz para Android.<br />
-      6 modos de jogo • 5 temas visuais • 4 pacotes de som • PT-BR / EN / ES
-    </p>
-    <div class="links">
-      <a class="btn primary" href="privacy-policy.html">Política de Privacidade / Privacy Policy</a>
-      <a class="btn" href="mailto:dsouzaduarte@gmail.com">Suporte / Support</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Diego Bezerra — início">
+        <span class="pip-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Diego Bezerra</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./" aria-current="page">SYMO</a>
+        <a class="nav-link" href="privacy-policy.html">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:dsouzaduarte@gmail.com">Suporte</a>
+      </nav>
     </div>
-    <div class="meta">Package: <code>io.github.diegobezerradev.symo</code></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="enter">
+            <div class="hero-kicker">
+              <img class="app-icon app-icon-sm" src="assets/icon.webp" alt="Ícone do SYMO" width="40" height="40" fetchpriority="high" />
+              <div>
+                <div style="color: var(--text); font-family: var(--font-sans); font-size: 14px; font-weight: 500;">SYMO</div>
+                <div class="meta-label">io.github.diegobezerradev.symo</div>
+              </div>
+            </div>
+
+            <h1 class="hero-title">Memória, ritmo e luz em cada rodada</h1>
+            <p class="hero-sub">
+              Observe a sequência, toque os pads no tempo certo e teste seus reflexos em seis modos distintos para Android, sem login e pronto para jogar offline
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" id="symo-play-btn" href="https://play.google.com/store/apps/details?id=io.github.diegobezerradev.symo" target="_blank" rel="noopener">
+                <span>Baixar no Google Play</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn" id="symo-privacy-btn" href="privacy-policy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Política de privacidade</span>
+              </a>
+            </div>
+
+            <div class="spec-strip" aria-label="Resumo do aplicativo">
+              <div class="spec-item">
+                <span class="spec-value">6</span>
+                <span class="spec-label">Modos de jogo</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">5</span>
+                <span class="spec-label">Temas visuais</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">4</span>
+                <span class="spec-label">Pacotes de som</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">3</span>
+                <span class="spec-label">Idiomas</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="symo-stage enter enter-d1">
+            <div class="pad-deck" aria-label="Prévia interativa dos pads do SYMO">
+              <div class="deck-bar">
+                <span class="deck-status" id="deck-status">Modo livre</span>
+                <button type="button" class="btn btn-sm" id="play-seq-btn">Testar</button>
+              </div>
+
+              <div class="seq-pips" id="seq-pips" aria-live="polite">
+                <span class="seq-pip"></span>
+                <span class="seq-pip"></span>
+                <span class="seq-pip"></span>
+                <span class="seq-pip"></span>
+              </div>
+
+              <div class="pad-grid">
+                <button type="button" class="pad-btn" data-pad="0" aria-label="Pad 1 — nota Dó">
+                  <span>1</span>
+                  <small>C4</small>
+                </button>
+                <button type="button" class="pad-btn" data-pad="1" aria-label="Pad 2 — nota Mi">
+                  <span>2</span>
+                  <small>E4</small>
+                </button>
+                <button type="button" class="pad-btn" data-pad="2" aria-label="Pad 3 — nota Sol">
+                  <span>3</span>
+                  <small>G4</small>
+                </button>
+                <button type="button" class="pad-btn" data-pad="3" aria-label="Pad 4 — nota Dó agudo">
+                  <span>4</span>
+                  <small>C5</small>
+                </button>
+              </div>
+
+              <div class="deck-foot">
+                <div class="deck-keys">
+                  <span>Teclas</span>
+                  <span class="keycap">1</span>
+                  <span class="keycap">2</span>
+                  <span class="keycap">3</span>
+                  <span class="keycap">4</span>
+                </div>
+                <span class="meta-label" id="deck-score">Livre</span>
+              </div>
+            </div>
+
+            <div class="device-card">
+              <div class="device-screen">
+                <img id="preview-img" src="assets/classic.webp" alt="Captura real do SYMO no modo Clássico" width="540" height="960" fetchpriority="high" />
+              </div>
+              <div class="mode-tabs" role="tablist" aria-label="Capturas de tela por modo">
+                <button type="button" class="mode-tab" role="tab" aria-selected="true" data-src="assets/classic.webp" data-alt="Captura real do SYMO no modo Clássico">Clássico</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-src="assets/grid3x3.webp" data-alt="Captura real do SYMO no modo Grade 3x3">3x3</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-src="assets/blitz.webp" data-alt="Captura real do SYMO no modo Blitz">Blitz</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="modos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="modos-title">Seis modos para treinar ritmo e atenção</h2>
+          <span class="meta-label">Recorde individual por modo</span>
+        </div>
+
+        <div class="modes-layout">
+          <div class="modes-table">
+            <div class="mode-row">
+              <span class="mode-idx">01</span>
+              <div>
+                <h3>Clássico</h3>
+                <p>A sequência cresce um passo por rodada com resposta sonora e visual imediata.</p>
+              </div>
+            </div>
+            <div class="mode-row">
+              <span class="mode-idx">02</span>
+              <div>
+                <h3>Blitz</h3>
+                <p>Cronômetro regressivo a cada entrada e multiplicador por acerto consecutivo.</p>
+              </div>
+            </div>
+            <div class="mode-row">
+              <span class="mode-idx">03</span>
+              <div>
+                <h3>Grade 3x3</h3>
+                <p>Nove pads simultâneos para sequências mais longas e padrões espaciais complexos.</p>
+              </div>
+            </div>
+            <div class="mode-row">
+              <span class="mode-idx">04</span>
+              <div>
+                <h3>Reverso</h3>
+                <p>Observe a sequência normalmente e devolva cada passo na ordem inversa.</p>
+              </div>
+            </div>
+            <div class="mode-row">
+              <span class="mode-idx">05</span>
+              <div>
+                <h3>Velocidade</h3>
+                <p>O intervalo entre notas encurta a cada rodada vencida exigindo reflexo rápido.</p>
+              </div>
+            </div>
+            <div class="mode-row">
+              <span class="mode-idx">06</span>
+              <div>
+                <h3>Desafio diário</h3>
+                <p>Uma sequência sincronizada por dia para manter sua sequência ativa.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel">
+            <h3>Ficha técnica</h3>
+            <ul class="fact-list" style="margin-top: 16px;">
+              <li><span>Pacote</span><span>io.github.diegobezerradev.symo</span></li>
+              <li><span>Plataforma</span><span>Android 8.0+</span></li>
+              <li><span>Idiomas</span><span>PT-BR · EN · ES</span></li>
+              <li><span>Conta</span><span>Não exige login</span></li>
+              <li><span>Armazenamento</span><span>Local no aparelho</span></li>
+              <li><span>Compra no app</span><span>SYMO PRO (única)</span></li>
+            </ul>
+            <p style="margin-top: 16px;">
+              Precisa de ajuda com o aplicativo ou com o desbloqueio PRO? Escreva para o suporte.
+            </p>
+            <a class="text-link mono" href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 SYMO — Diego Bezerra</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="privacy-policy.html">Privacidade</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:dsouzaduarte@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      // Screenshot mode switcher
+      const previewImg = document.getElementById('preview-img');
+      const modeTabs = Array.from(document.querySelectorAll('.mode-tab'));
+      modeTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          modeTabs.forEach((t) => t.setAttribute('aria-selected', 'false'));
+          tab.setAttribute('aria-selected', 'true');
+          previewImg.src = tab.dataset.src;
+          previewImg.alt = tab.dataset.alt;
+        });
+      });
+
+      // Interactive SYMO 2x2 pad synth + 4-step sequence demo
+      const freqs = [261.63, 329.63, 392.0, 523.25];
+      const padColors = ['#e13b5c', '#26c6f0', '#28c775', '#e8b347'];
+      const pads = Array.from(document.querySelectorAll('.pad-btn'));
+      const pips = Array.from(document.querySelectorAll('#seq-pips .seq-pip'));
+      const statusEl = document.getElementById('deck-status');
+      const scoreEl = document.getElementById('deck-score');
+      const playSeqBtn = document.getElementById('play-seq-btn');
+
+      let audioCtx = null;
+      let sequence = [];
+      let inputIndex = 0;
+      let playbackLocked = false;
+
+      function tone(index, duration = 0.22) {
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(freqs[index], now);
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.18, now + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + duration + 0.02);
+        } catch (_) {}
+      }
+
+      function flashPad(index, ms = 240) {
+        const btn = pads[index];
+        if (!btn) return;
+        btn.classList.add('lit');
+        tone(index, ms / 1000);
+        setTimeout(() => btn.classList.remove('lit'), ms);
+      }
+
+      function paintPips(filledCount, seq) {
+        pips.forEach((pip, idx) => {
+          if (idx < filledCount && seq[idx] !== undefined) {
+            pip.style.backgroundColor = padColors[seq[idx]];
+            pip.style.borderColor = padColors[seq[idx]];
+          } else {
+            pip.style.backgroundColor = '';
+            pip.style.borderColor = '';
+          }
+        });
+      }
+
+      function startSequence() {
+        if (playbackLocked) return;
+        playbackLocked = true;
+        sequence = Array.from({ length: 4 }, () => Math.floor(Math.random() * 4));
+        inputIndex = 0;
+        paintPips(0, sequence);
+        statusEl.textContent = 'Observe a sequência';
+        scoreEl.textContent = '0 / 4';
+
+        sequence.forEach((padIdx, step) => {
+          setTimeout(() => {
+            flashPad(padIdx, 280);
+            if (step === sequence.length - 1) {
+              setTimeout(() => {
+                playbackLocked = false;
+                statusEl.textContent = 'Sua vez de repetir';
+              }, 320);
+            }
+          }, 260 + step * 440);
+        });
+      }
+
+      function handlePad(index) {
+        if (playbackLocked) return;
+        flashPad(index, 200);
+
+        if (sequence.length === 0) {
+          scoreEl.textContent = 'Pad ' + (index + 1);
+          return;
+        }
+
+        if (index === sequence[inputIndex]) {
+          inputIndex += 1;
+          paintPips(inputIndex, sequence);
+          scoreEl.textContent = inputIndex + ' / ' + sequence.length;
+          if (inputIndex === sequence.length) {
+            statusEl.textContent = 'Sequência concluída';
+            sequence = [];
+          }
+        } else {
+          statusEl.textContent = 'Passo incorreto · tente novamente';
+          scoreEl.textContent = 'Reinicie';
+          sequence = [];
+          inputIndex = 0;
+          paintPips(0, []);
+        }
+      }
+
+      pads.forEach((btn) => {
+        btn.addEventListener('click', () => handlePad(Number(btn.dataset.pad)));
+      });
+
+      playSeqBtn.addEventListener('click', startSequence);
+
+      window.addEventListener('keydown', (e) => {
+        if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+        if (e.key >= '1' && e.key <= '4') {
+          handlePad(Number(e.key) - 1);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -25,6 +25,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://diegobezerradev.vercel.app/shootsheet/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://diegobezerradev.vercel.app/prumo/privacy-policy.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
@@ -38,6 +44,12 @@
   </url>
   <url>
     <loc>https://diegobezerradev.vercel.app/symo/privacy-policy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://diegobezerradev.vercel.app/shootsheet/privacy-policy.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

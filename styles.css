@@ -197,6 +197,9 @@ a {
   .nav-link {
     padding: 0 12px;
   }
+}
+
+@media (min-width: 680px) {
   .nav-link-secondary {
     display: inline-flex;
   }
@@ -1211,6 +1214,23 @@ body[data-app="simplegrid"] .text-link:hover {
   border-color: var(--accent);
 }
 
+body[data-app="shootsheet"] {
+  --accent: #f5a623;
+  --accent-dim: rgba(245, 166, 35, 0.15);
+  --btn-primary-bg: #f5a623;
+  --btn-primary-fg: #0b0d14;
+  --btn-primary-hover: #ffc45c;
+}
+
+body[data-app="shootsheet"] :focus-visible {
+  outline-color: var(--accent);
+}
+
+body[data-app="shootsheet"] .text-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 body[data-app="prumo"] {
   --bg-deep: #04150f;
   --bg: #051d15;
@@ -1894,4 +1914,106 @@ input[type="range"]:focus-visible {
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
+}
+
+/* ShootSheet scenario simulator */
+
+.sim-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.sim-tab {
+  height: 38px;
+  padding: 0 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--hairline);
+  background-color: var(--bg-deep);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.sim-tab:hover {
+  color: var(--text);
+  border-color: var(--hairline-strong);
+}
+
+.sim-tab[aria-selected="true"] {
+  background-color: var(--accent-dim);
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.sim-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 14px 0 0;
+}
+
+.sim-setting {
+  background-color: var(--bg-deep);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+}
+
+.sim-setting:last-child {
+  grid-column: 1 / -1;
+}
+
+.sim-setting dt {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.sim-setting dd {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.sim-tip {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--r-sm);
+  background-color: var(--bg-deep);
+}
+
+.sim-tip-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.sim-tip p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-secondary);
 }

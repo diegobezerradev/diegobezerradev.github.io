@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShootSheet — Guia de configurações de câmera | DSB Studio</title>
+  <meta name="description" content="ShootSheet reúne configurações recomendadas de abertura, obturador, ISO, balanço de branco e foco para dezenas de cenários de fotografia, com dicas práticas, explicações interativas e modo escuro — offline e sem conta." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/shootsheet/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ShootSheet — Guia de configurações de câmera" />
+  <meta property="og:description" content="Abertura, obturador, ISO, balanço de branco e foco recomendados para cada cenário, com dicas práticas e explicações interativas. Offline, sem conta e com opção sem anúncios." />
+  <meta property="og:url" content="https://diegobezerradev.vercel.app/shootsheet/" />
+  <meta property="og:image" content="https://diegobezerradev.vercel.app/shootsheet/assets/og.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ShootSheet",
+    "operatingSystem": "Android",
+    "applicationCategory": "PhotographyApplication",
+    "description": "Pocket cheat sheet with recommended camera settings (aperture, shutter speed, ISO, white balance and focus) for real-world photography scenarios, plus pro tips and interactive explanations.",
+    "url": "https://diegobezerradev.vercel.app/shootsheet/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dsbezerra.shootsheet",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "publisher": { "@type": "Organization", "name": "DSB Studio" }
+  }
+  </script>
+</head>
+<body data-app="shootsheet">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./" aria-current="page">ShootSheet</a>
+        <a class="nav-link" href="privacy-policy.html">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="enter">
+            <div class="app-hero-kicker">
+              <img class="app-icon" src="assets/icon.png" alt="Ícone do ShootSheet, símbolo de câmera em âmbar" width="44" height="44" fetchpriority="high" />
+              <div>
+                <div class="app-hero-name">ShootSheet</div>
+                <div class="meta-label">Guia de bolso para fotografia · Android</div>
+              </div>
+            </div>
+
+            <h1 class="hero-title">A configuração certa, na hora da foto</h1>
+            <p class="hero-sub">
+              Consulte abertura, obturador, ISO, balanço de branco e foco recomendados para cada cenário — com dicas práticas, explicações interativas e modo escuro para fotografar em pouca luz
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" id="shootsheet-play-btn" href="https://play.google.com/store/apps/details?id=com.dsbezerra.shootsheet" target="_blank" rel="noopener">
+                <span>Baixar no Google Play</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn" id="shootsheet-privacy-btn" href="privacy-policy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Política de privacidade</span>
+              </a>
+            </div>
+
+            <div class="spec-strip" aria-label="Resumo do aplicativo">
+              <div class="spec-item">
+                <span class="spec-value">6+</span>
+                <span class="spec-label">Categorias</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">18+</span>
+                <span class="spec-label">Cenários</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">18</span>
+                <span class="spec-label">Idiomas</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">100%</span>
+                <span class="spec-label">Offline-first</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-panel enter enter-d1" aria-label="Simulador de cenários do ShootSheet">
+            <div class="demo-head">
+              <span class="demo-status" id="sim-status" aria-live="polite">Hora Dourada · Retratos</span>
+              <span class="meta-label">Simulador</span>
+            </div>
+
+            <div class="sim-tabs" role="tablist" aria-label="Cenários de fotografia">
+              <button type="button" class="sim-tab" role="tab" aria-selected="true" data-scenario="golden">Hora Dourada</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="waterfall">Cachoeira Sedosa</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="milky">Via Láctea</button>
+              <button type="button" class="sim-tab" role="tab" aria-selected="false" data-scenario="street">Rua à Noite</button>
+            </div>
+
+            <dl class="sim-settings">
+              <div class="sim-setting">
+                <dt>Abertura</dt>
+                <dd id="sim-aperture">f/1.8 – f/4</dd>
+              </div>
+              <div class="sim-setting">
+                <dt>Obturador</dt>
+                <dd id="sim-shutter">1/100 – 1/500</dd>
+              </div>
+              <div class="sim-setting">
+                <dt>ISO</dt>
+                <dd id="sim-iso">100 – 400</dd>
+              </div>
+              <div class="sim-setting">
+                <dt>Balanço de branco</dt>
+                <dd id="sim-wb">Nublado</dd>
+              </div>
+              <div class="sim-setting">
+                <dt>Foco</dt>
+                <dd id="sim-focus">AF-S</dd>
+              </div>
+            </dl>
+
+            <div class="sim-tip">
+              <span class="sim-tip-label">Dica Pro</span>
+              <p id="sim-tip">Posicione o assunto com o sol atrás para criar um contorno natural. Um rebatedor branco ou uma parede clara preenche as sombras sem queimar o fundo.</p>
+            </div>
+
+            <p class="demo-caption">
+              Demonstração interativa. No app, cada ajuste abre uma explicação e o cenário pode ser salvo nos favoritos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="recursos-title">Feito para decidir rápido no campo</h2>
+          <span class="meta-label">Do retrato à via láctea</span>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Biblioteca de cenários</h3>
+            <p>Retratos, paisagens, ação, noite, eventos e rua: 18 cenários prontos, organizados em uma grade responsiva.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Busca instantânea</h3>
+            <p>Filtre cenários de todas as categorias pelo nome e acompanhe a contagem de resultados enquanto digita.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Explicação em cada ajuste</h3>
+            <p>Toque em abertura, obturador, ISO, balanço de branco ou foco para entender o que ele faz e quando usar.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">04</span>
+            <h3>Favoritos no aparelho</h3>
+            <p>Marque os cenários que mais usa. A lista fica salva em DataStore e volta na próxima vez que abrir o app.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">05</span>
+            <h3>Tema escuro de baixo brilho</h3>
+            <p>Paleta escura com destaque âmbar, pensada para ler o celular sem arruinar a visão noturna.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">06</span>
+            <h3>Catálogo atualizável</h3>
+            <p>Remote Config e Realtime Database entregam novos cenários e categorias sem esperar por uma atualização do app.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">07</span>
+            <h3>18 idiomas</h3>
+            <p>Interface traduzida do português ao japonês, com suporte a RTL para quem lê em árabe.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">08</span>
+            <h3>Opção sem anúncios</h3>
+            <p>Compra única remove banners e interstitials. Quem compra não inicializa nem carrega anúncios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="dentro-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="dentro-title">Por dentro do app</h2>
+          <span class="meta-label">Capturas reais · tema escuro</span>
+        </div>
+
+        <div class="shot-strip">
+          <img src="assets/shot-home.png" alt="Tela inicial do ShootSheet com categorias e cenários em destaque" width="720" height="1280" loading="lazy" />
+          <img src="assets/shot-scenarios.png" alt="Lista de cenários do ShootSheet com busca e filtro por categoria" width="720" height="1280" loading="lazy" />
+          <img src="assets/shot-detail.png" alt="Detalhe de um cenário com os cinco ajustes recomendados e a dica pro" width="720" height="1280" loading="lazy" />
+          <img src="assets/shot-tooltip.png" alt="Explicação de um ajuste de câmera aberta sobre o cenário" width="720" height="1280" loading="lazy" />
+          <img src="assets/shot-favorites.png" alt="Cenários favoritos salvos no aparelho" width="720" height="1280" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="como-title">Como usar</h2>
+          <span class="meta-label">Três passos, sem conta</span>
+        </div>
+
+        <div class="modes-layout">
+          <div class="steps" style="grid-template-columns: 1fr;">
+            <div class="step">
+              <span class="step-num">01</span>
+              <h3>Escolha o cenário</h3>
+              <p>Navegue pelas categorias ou busque pelo nome — do retrato na hora dourada à via láctea no campo.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">02</span>
+              <h3>Leia os ajustes</h3>
+              <p>Veja abertura, obturador, ISO, balanço de branco e foco recomendados, com uma dica pro para o contexto.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">03</span>
+              <h3>Ajuste a câmera e fotografe</h3>
+              <p>Toque em qualquer ajuste para entender o porquê, salve nos favoritos e volte ao cenário em um toque.</p>
+            </div>
+            <div class="disclaimer">
+              <p><strong>Sem conta e funciona offline.</strong> O catálogo acompanha o app; a sincronização remota é opcional e só atualiza o conteúdo.</p>
+            </div>
+          </div>
+
+          <aside class="panel">
+            <h3>Ficha técnica</h3>
+            <ul class="fact-list" style="margin-top: 16px;">
+              <li><span>Plataforma</span><span>Android 7.0+</span></li>
+              <li><span>Idiomas</span><span>18</span></li>
+              <li><span>Preço</span><span>Gratuito · Opção sem anúncios</span></li>
+              <li><span>Conta</span><span>Não exige</span></li>
+              <li><span>Uso</span><span>Funciona offline</span></li>
+            </ul>
+            <p style="margin-top: 16px;">
+              Precisa de ajuda com o aplicativo, uma compra ou privacidade? Escreva para o suporte.
+            </p>
+            <a class="text-link mono" href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="privacidade-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="privacidade-title">Privacidade e transparência</h2>
+          <span class="meta-label">O que fica no aparelho</span>
+        </div>
+
+        <div class="info-grid">
+          <div class="panel">
+            <h3>Seus favoritos ficam com você</h3>
+            <p>
+              Os cenários salvos e o cache do catálogo ficam no armazenamento privado do aplicativo. O ShootSheet não pede nome, e-mail ou login, e nenhum dado pessoal é enviado à DSB Studio.
+            </p>
+            <a class="text-link" href="privacy-policy.html">Ler a política de privacidade</a>
+          </div>
+          <div class="panel">
+            <h3>Anúncios, compra e catálogo</h3>
+            <p>
+              O app usa Google AdMob com consentimento UMP quando exigido, Firebase para catálogo e diagnóstico, e Google Play para a compra única sem anúncios. A política detalha cada serviço e seus controles.
+            </p>
+            <a class="text-link mono" href="https://play.google.com/store/apps/details?id=com.dsbezerra.shootsheet" target="_blank" rel="noopener">Google Play</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Pronto para fotografar com segurança?</h2>
+            <p>Instale o ShootSheet e leve as configurações de câmera no bolso.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.dsbezerra.shootsheet" target="_blank" rel="noopener">
+              <span>Baixar no Google Play</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn" href="privacy-policy.html">Privacidade</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 DSB Studio</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="privacy-policy.html">Privacidade</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const scenarios = {
+        golden: {
+          status: 'Hora Dourada · Retratos',
+          aperture: 'f/1.8 – f/4',
+          shutter: '1/100 – 1/500',
+          iso: '100 – 400',
+          wb: 'Nublado',
+          focus: 'AF-S',
+          tip: 'Posicione o assunto com o sol atrás para criar um contorno natural. Um rebatedor branco ou uma parede clara preenche as sombras sem queimar o fundo.'
+        },
+        waterfall: {
+          status: 'Cachoeira Sedosa · Paisagens',
+          aperture: 'f/11 – f/16',
+          shutter: '0,5 – 4 s',
+          iso: '50 – 100',
+          wb: 'Luz do dia',
+          focus: 'Manual',
+          tip: 'Use um filtro ND em luz forte. O efeito "algodão" aparece perto de 1 s e fica mais sedoso com 2–4 s; tripé e disparo remoto evitam tremido.'
+        },
+        milky: {
+          status: 'Via Láctea · Noite e Astro',
+          aperture: 'f/1.4 – f/2.8',
+          shutter: '15 – 25 s',
+          iso: '1600 – 6400',
+          wb: 'Automático',
+          focus: 'Manual ∞',
+          tip: 'Foque manualmente em uma estrela brilhante e confira no zoom. A regra dos 500 limita o tempo de exposição: 500 ÷ distância focal (mm) antes de as estrelas arrastarem.'
+        },
+        street: {
+          status: 'Rua à Noite · Rua',
+          aperture: 'f/1.4 – f/2',
+          shutter: '1/60 – 1/125',
+          iso: '1600 – 6400',
+          wb: 'Automático',
+          focus: 'AF-S',
+          tip: 'Exponha pelas luzes: mantenha os letreiros sem estourar e deixe as sombras caírem. Espere o instante em que alguém entra no bolsão de luz.'
+        }
+      };
+
+      const tabs = Array.from(document.querySelectorAll('.sim-tab'));
+      const status = document.getElementById('sim-status');
+      const fields = {
+        aperture: document.getElementById('sim-aperture'),
+        shutter: document.getElementById('sim-shutter'),
+        iso: document.getElementById('sim-iso'),
+        wb: document.getElementById('sim-wb'),
+        focus: document.getElementById('sim-focus'),
+        tip: document.getElementById('sim-tip')
+      };
+
+      function select(key) {
+        const scenario = scenarios[key];
+        if (!scenario) return;
+        status.textContent = scenario.status;
+        fields.aperture.textContent = scenario.aperture;
+        fields.shutter.textContent = scenario.shutter;
+        fields.iso.textContent = scenario.iso;
+        fields.wb.textContent = scenario.wb;
+        fields.focus.textContent = scenario.focus;
+        fields.tip.textContent = scenario.tip;
+        tabs.forEach((tab) => {
+          tab.setAttribute('aria-selected', String(tab.dataset.scenario === key));
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => select(tab.dataset.scenario));
+      });
+    })();
+  </script>
+</body>
+</html>

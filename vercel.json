@@ -9,7 +9,11 @@
     { "source": "/posture-maker/:path*", "destination": "/prumo/:path*", "permanent": true },
     { "source": "/simple-grid", "destination": "/simplegrid/", "permanent": true },
     { "source": "/simple-grid/", "destination": "/simplegrid/", "permanent": true },
-    { "source": "/simple-grid/:path*", "destination": "/simplegrid/:path*", "permanent": true }
+    { "source": "/simple-grid/:path*", "destination": "/simplegrid/:path*", "permanent": true },
+    { "source": "/shoot-sheet", "destination": "/shootsheet/", "permanent": true },
+    { "source": "/shoot-sheet/", "destination": "/shootsheet/", "permanent": true },
+    { "source": "/shoot-sheet/:path*", "destination": "/shootsheet/:path*", "permanent": true },
+    { "source": "/shootsheet/privacy", "destination": "/shootsheet/privacy-policy.html", "permanent": true }
   ],
   "headers": [
     {

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prumo — Política de privacidade</title>
+  <meta name="description" content="Política de privacidade oficial do Prumo, da DSB Studio, em português e inglês." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/prumo/privacy-policy.html" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body data-app="prumo">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./">Prumo</a>
+        <a class="nav-link" href="privacy-policy.html" aria-current="page">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="policy-shell">
+    <div class="wrap">
+      <div class="policy-grid">
+        <aside class="policy-aside">
+          <div class="app-identity">
+            <img class="app-icon app-icon-sm" src="assets/icon.png" alt="Ícone do Prumo" width="40" height="40" />
+            <div style="min-width: 0;">
+              <div style="font-size: 15px; font-weight: 500; color: var(--text);">Prumo</div>
+              <div class="meta-label" style="font-size: 11px; white-space: nowrap;">DSB Studio</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="meta-label" style="margin-bottom: 8px;" id="lang-heading">Idioma</div>
+            <div class="lang-switch two" role="tablist" aria-label="Idioma da política">
+              <button type="button" role="tab" aria-selected="true" data-lang="pt">PT-BR</button>
+              <button type="button" role="tab" aria-selected="false" data-lang="en">EN</button>
+            </div>
+          </div>
+
+          <nav aria-label="Seções do documento">
+            <div class="meta-label" style="margin-bottom: 8px;" id="toc-heading">Seções</div>
+            <ul class="toc-list" id="toc-list"></ul>
+          </nav>
+
+          <div>
+            <a class="text-link" id="back-app-link" href="./">Voltar para o Prumo</a>
+          </div>
+        </aside>
+
+        <div>
+          <article id="lang-pt" class="policy-article active" lang="pt-BR">
+            <h1>Política de privacidade</h1>
+            <p class="meta-label" style="margin-bottom: 24px;">Última atualização · 06 de dezembro de 2026</p>
+            <p>
+              O <strong>Prumo</strong>, anteriormente publicado como
+              <strong>Posture Maker</strong>, é um aplicativo da <strong>DSB Studio</strong>. Esta política explica
+              como o aplicativo trata dados de pacientes, fotos, medidas e informações técnicas na versão 2.0 e
+              quais escolhas você tem.
+            </p>
+            <p class="disclaimer" style="margin: 20px 0;">
+              <strong>Prumo não é um dispositivo médico.</strong> É uma ferramenta educacional e de apoio
+              profissional; não diagnostica, trata, cura ou previne condições de saúde.
+            </p>
+
+            <h2 id="pt-1">1. Escopo e responsável</h2>
+            <p>
+              O controlador dos dados descritos nesta política é a <strong>DSB Studio</strong>, desenvolvedora do
+              Prumo. O aplicativo não exige cadastro, login ou conta e não possui servidor próprio para armazenar
+              avaliações, fotos ou dados de pacientes.
+            </p>
+
+            <h2 id="pt-2">2. Dados clínicos e de pacientes</h2>
+            <p>
+              Nomes de pacientes, observações, fotos, pontos anatômicos, medidas, classificações, margens e laudos
+              gerados ficam armazenados <strong>localmente no aparelho</strong>, no banco de dados e nos arquivos
+              privados do aplicativo. Esses dados <strong>não são enviados para a DSB Studio nem para servidores de
+              terceiros</strong>.
+            </p>
+            <p>
+              Os dados clínicos são <strong>excluídos do backup do Android</strong> pelas regras de
+              <code>dataExtractionRules</code> e <code>fullBackupContent</code>. Isso impede que registros de
+              pacientes e fotos de avaliação sejam copiados para o Google Drive pelo backup automático. As
+              preferências do aplicativo podem ser incluídas no backup, mas não contêm dados clínicos.
+            </p>
+
+            <h2 id="pt-3">3. Fotos, câmera e galeria</h2>
+            <p>
+              A foto de avaliação é escolhida por você no seletor de fotos do Android ou capturada pela câmera
+              quando você toca em tirar uma foto. O aplicativo recebe apenas a imagem selecionada para a avaliação
+              em andamento, sem acesso amplo à galeria.
+            </p>
+
+            <h2 id="pt-4">4. IA opcional no aparelho</h2>
+            <p>
+              A estimativa automática de pontos é opcional. Quando você ativa o recurso, o aplicativo baixa um
+              modelo do <strong>MediaPipe BlazePose</strong> por HTTPS e o executa <strong>inteiramente no
+              aparelho</strong>. A foto não é enviada para um servidor de IA. Você pode remover o modelo baixado
+              nas configurações do aplicativo e liberar o espaço ocupado.
+            </p>
+
+            <h2 id="pt-5">5. Laudo e compartilhamento</h2>
+            <p>
+              O laudo em PDF é gerado no próprio aparelho. Quando você escolhe compartilhar, o arquivo é entregue
+              ao aplicativo selecionado no menu do Android; o tratamento a partir daí segue a política desse
+              aplicativo. A DSB Studio não recebe uma cópia do laudo.
+            </p>
+
+            <h2 id="pt-6">6. Anúncios (Google AdMob)</h2>
+            <p>
+              O Prumo exibe anúncios fornecidos pelo <strong>Google AdMob</strong>. Para exibir, medir e prevenir
+              fraude em anúncios, o Google Mobile Ads SDK pode tratar identificadores de dispositivo (como o ID de
+              Publicidade do Android), endereço IP aproximado, informações de diagnóstico e interações com anúncios.
+            </p>
+            <p>
+              Usuários no Espaço Econômico Europeu, no Reino Unido e na Suíça veem um formulário de consentimento
+              do <strong>Google UMP</strong> antes do carregamento de anúncios personalizados. Você pode redefinir
+              ou limitar o ID de Publicidade nas configurações do Android em <em>Configurações → Google → Anúncios</em>.
+            </p>
+            <p>
+              Saiba mais em
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a> e
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de apps parceiros</a>.
+            </p>
+
+            <h2 id="pt-7">7. Análise e diagnóstico (Google Firebase)</h2>
+            <p>
+              O aplicativo usa <strong>Firebase Analytics</strong> e <strong>Firebase Crashlytics</strong> (Google LLC)
+              para entender o uso geral do app e identificar falhas. Esses serviços podem tratar eventos agregados de
+              uso, registros de falha, modelo do aparelho, versão do Android, idioma e identificadores técnicos de
+              instância do aplicativo.
+            </p>
+            <p>
+              A DSB Studio não envia intencionalmente fotos, nomes de pacientes, medidas ou observações clínicas a
+              esses serviços. Registros de falha podem conter informações técnicas sobre o estado do aplicativo e do
+              aparelho. Consulte também a
+              <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidade e Segurança no Firebase</a>.
+            </p>
+
+            <h2 id="pt-8">8. Compras no aplicativo</h2>
+            <p>
+              O Prumo é gratuito e não possui compras no aplicativo nem assinaturas. Não há cobrança nem dados de
+              pagamento tratados pelo aplicativo.
+            </p>
+
+            <h2 id="pt-9">9. Retenção e exclusão</h2>
+            <p>
+              Pacientes, avaliações, fotos e laudos permanecem no aparelho até você excluí-los. O aplicativo permite
+              apagar avaliações e pacientes; desinstalar o app remove os dados locais. Como os dados clínicos ficam
+              fora do backup do Android, eles não são restaurados em outro aparelho. Não existe cópia remota na DSB
+              Studio para excluir.
+            </p>
+
+            <h2 id="pt-10">10. Crianças</h2>
+            <p>
+              O Prumo é uma ferramenta profissional e educacional, não direcionada a crianças menores de 13 anos.
+              Não coletamos conscientemente dados pessoais de crianças. O uso com pacientes menores deve seguir as
+              regras aplicáveis e a supervisão do profissional responsável.
+            </p>
+
+            <h2 id="pt-11">11. Segurança</h2>
+            <p>
+              Os dados ficam no armazenamento privado do aplicativo, protegidos pelos mecanismos do Android, e são
+              excluídos do backup do sistema. A comunicação com os SDKs do Google e o download opcional do modelo de
+              IA usam conexões criptografadas em trânsito. Nenhum método é totalmente imune a falhas, mas o
+              aplicativo é projetado para manter o conteúdo clínico no dispositivo.
+            </p>
+
+            <h2 id="pt-12">12. Seus direitos (LGPD e GDPR)</h2>
+            <p>
+              Dependendo do seu país, você pode ter direito a acessar, corrigir ou excluir dados pessoais,
+              limitar ou se opor ao tratamento e solicitar informações sobre compartilhamento. Como o conteúdo
+              clínico fica no aparelho e não há conta na DSB Studio, o controle principal é local: exclua pacientes
+              e avaliações no app, limpe os dados do aplicativo ou desinstale-o. Para direitos relacionados aos SDKs
+              do Google, use também os controles de anúncios e privacidade da sua conta Google.
+            </p>
+            <p>
+              Solicitações podem ser enviadas para
+              <a href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>.
+            </p>
+
+            <h2 id="pt-13">13. Alterações nesta política</h2>
+            <p>
+              Podemos atualizar esta política quando o aplicativo ou a legislação mudar. A data no topo indica a
+              última revisão. Mudanças relevantes serão publicadas nesta página antes de entrar em vigor.
+            </p>
+
+            <h2 id="pt-14">14. Contato</h2>
+            <p>
+              Dúvidas sobre privacidade, sugestões ou solicitações:
+              <a href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>.
+            </p>
+          </article>
+
+          <article id="lang-en" class="policy-article" lang="en">
+            <h1>Privacy Policy</h1>
+            <p class="meta-label" style="margin-bottom: 24px;">Last updated · December 6, 2026</p>
+            <p>
+              <strong>Prumo</strong>, previously published as
+              <strong>Posture Maker</strong>, is an app by <strong>DSB Studio</strong>. This policy explains how the
+              app handles patient data, photos, measurements and technical information in version 2.0, and what
+              choices you have.
+            </p>
+            <p class="disclaimer" style="margin: 20px 0;">
+              <strong>Prumo is not a medical device.</strong> It is an educational and professional support tool;
+              it does not diagnose, treat, cure or prevent any health condition.
+            </p>
+
+            <h2 id="en-1">1. Scope and controller</h2>
+            <p>
+              The controller of the data described here is <strong>DSB Studio</strong>, the developer of Prumo. The
+              app requires no sign-up, login or account and has no developer server that stores assessments,
+              photos or patient data.
+            </p>
+
+            <h2 id="en-2">2. Clinical and patient data</h2>
+            <p>
+              Patient names, notes, photos, anatomical landmarks, measurements, classifications, margins and
+              generated reports are stored <strong>locally on your device</strong>, in the app's database and
+              private files. This data is <strong>not sent to DSB Studio or to third-party servers</strong>.
+            </p>
+            <p>
+              Clinical data is <strong>excluded from Android backup</strong> through <code>dataExtractionRules</code>
+              and <code>fullBackupContent</code>. This prevents patient records and assessment photos from being
+              copied to Google Drive by automatic backup. App preferences may be included in backup, but they do
+              not contain clinical data.
+            </p>
+
+            <h2 id="en-3">3. Photos, camera and gallery</h2>
+            <p>
+              The assessment photo is chosen by you in the Android photo picker or captured by the camera when you
+              tap to take a picture. The app receives only the image selected for the current assessment, without
+              broad gallery access.
+            </p>
+
+            <h2 id="en-4">4. Optional on-device AI</h2>
+            <p>
+              Automatic landmark estimation is optional. When you enable it, the app downloads a
+              <strong>MediaPipe BlazePose</strong> model over HTTPS and runs it
+              <strong>entirely on the device</strong>. The photo is not sent to an AI server. You can remove the
+              downloaded model in the app settings and reclaim the space.
+            </p>
+
+            <h2 id="en-5">5. Report and sharing</h2>
+            <p>
+              The PDF report is generated on the device. When you choose to share it, the file is handed to the
+              app you select in the Android sheet; processing from that point is governed by that app's policy.
+              DSB Studio does not receive a copy of the report.
+            </p>
+
+            <h2 id="en-6">6. Advertising (Google AdMob)</h2>
+            <p>
+              Prumo shows ads provided by <strong>Google AdMob</strong>. To serve, measure and prevent ad fraud,
+              the Google Mobile Ads SDK may process device identifiers (such as the Android Advertising ID),
+              approximate IP address, diagnostics and ad interactions.
+            </p>
+            <p>
+              Users in the European Economic Area, the United Kingdom and Switzerland see a
+              <strong>Google UMP</strong> consent form before personalized ads load. You can reset or limit your
+              Advertising ID in Android settings under <em>Settings → Google → Ads</em>.
+            </p>
+            <p>
+              Learn more in the
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>.
+            </p>
+
+            <h2 id="en-7">7. Analytics and diagnostics (Google Firebase)</h2>
+            <p>
+              The app uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC)
+              to understand general usage and identify crashes. These services may process aggregated usage
+              events, crash logs, device model, Android version, language and technical app-instance identifiers.
+            </p>
+            <p>
+              DSB Studio does not intentionally send photos, patient names, measurements or clinical notes to these
+              services. Crash logs may contain technical information about the app and device state. See also
+              <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.
+            </p>
+
+            <h2 id="en-8">8. In-app purchases</h2>
+            <p>
+              Prumo is free and has no in-app purchases or subscriptions. The app charges nothing and processes no
+              payment data.
+            </p>
+
+            <h2 id="en-9">9. Retention and deletion</h2>
+            <p>
+              Patients, assessments, photos and reports stay on the device until you delete them. The app lets you
+              delete assessments and patients; uninstalling the app removes its local data. Because clinical data
+              is excluded from Android backup, it is not restored on another device. There is no remote copy at DSB
+              Studio to delete.
+            </p>
+
+            <h2 id="en-10">10. Children</h2>
+            <p>
+              Prumo is a professional and educational tool, not directed to children under 13. We do not knowingly
+              collect personal data from children. Use with minor patients must follow applicable rules and the
+              supervising professional's responsibility.
+            </p>
+
+            <h2 id="en-11">11. Security</h2>
+            <p>
+              Data lives in the app's private storage, protected by Android, and is excluded from system backup.
+              Communication with Google SDKs and the optional AI model download use encrypted connections in
+              transit. No method is completely immune to failure, but the app is designed to keep clinical content
+              on the device.
+            </p>
+
+            <h2 id="en-12">12. Your rights (LGPD and GDPR)</h2>
+            <p>
+              Depending on your country, you may have the right to access, correct or delete personal data,
+              restrict or object to processing, and request information about sharing. Because clinical content
+              stays on the device and there is no DSB Studio account, the main control is local: delete patients
+              and assessments in the app, clear the app data or uninstall it. For rights related to Google SDKs,
+              also use the ads and privacy controls in your Google account.
+            </p>
+            <p>
+              Requests can be sent to
+              <a href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>.
+            </p>
+
+            <h2 id="en-13">13. Changes to this policy</h2>
+            <p>
+              We may update this policy when the app or the law changes. The date above shows the latest revision.
+              Material changes will be published on this page before they take effect.
+            </p>
+
+            <h2 id="en-14">14. Contact</h2>
+            <p>
+              Privacy questions, suggestions or requests:
+              <a href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 DSB Studio</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="./">Prumo</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const buttons = Array.from(document.querySelectorAll('.lang-switch button'));
+      const articles = Array.from(document.querySelectorAll('.policy-article'));
+      const tocList = document.getElementById('toc-list');
+      const tocHeading = document.getElementById('toc-heading');
+      const langHeading = document.getElementById('lang-heading');
+      const backLink = document.getElementById('back-app-link');
+      const labels = {
+        pt: { toc: 'Seções', lang: 'Idioma', back: 'Voltar para o Prumo' },
+        en: { toc: 'Sections', lang: 'Language', back: 'Back to Prumo' }
+      };
+
+      function buildToc(article) {
+        tocList.innerHTML = '';
+        article.querySelectorAll('h2').forEach((h2) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.href = '#' + h2.id;
+          a.textContent = h2.textContent;
+          li.appendChild(a);
+          tocList.appendChild(li);
+        });
+      }
+
+      function setLang(lang) {
+        const target = document.getElementById('lang-' + lang) || document.getElementById('lang-pt');
+        const copy = labels[lang] || labels.pt;
+        articles.forEach((a) => a.classList.toggle('active', a === target));
+        buttons.forEach((btn) => btn.setAttribute('aria-selected', String(btn.dataset.lang === lang)));
+        tocHeading.textContent = copy.toc;
+        langHeading.textContent = copy.lang;
+        backLink.textContent = copy.back;
+        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+        buildToc(target);
+      }
+
+      buttons.forEach((btn) => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+      const nav = (navigator.language || '').toLowerCase();
+      setLang(nav.startsWith('en') ? 'en' : 'pt');
+    })();
+  </script>
+</body>
+</html>

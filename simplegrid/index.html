@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Grid — Grade de desenho para Android | DSB Studio</title>
+  <meta name="description" content="Simple Grid (Grade Simples) sobrepõe uma grade quadriculada personalizável em qualquer foto de referência. Ajuste célula, cor, opacidade e exporte em resolução total." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/simplegrid/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Simple Grid — Grade de desenho para Android" />
+  <meta property="og:description" content="Grade quadriculada personalizável sobre qualquer foto, com opacidade uniforme, modo preto e branco e exportação em resolução total." />
+  <meta property="og:url" content="https://diegobezerradev.vercel.app/simplegrid/" />
+  <meta property="og:image" content="https://diegobezerradev.vercel.app/simplegrid/assets/og.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Simple Grid",
+    "alternateName": "Grade Simples",
+    "operatingSystem": "Android",
+    "applicationCategory": "GraphicsApplication",
+    "description": "Overlay a customizable square drawing grid on any reference photo for sketching, portraits and painting.",
+    "url": "https://diegobezerradev.vercel.app/simplegrid/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.diegobezerra.simplegrid",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "publisher": { "@type": "Organization", "name": "DSB Studio" }
+  }
+  </script>
+</head>
+<body data-app="simplegrid">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./" aria-current="page">Simple Grid</a>
+        <a class="nav-link" href="privacy-policy.html">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="enter">
+            <div class="app-hero-kicker">
+              <img class="app-icon" src="assets/icon.png" alt="Ícone do Simple Grid, grade azul 5 por 5" width="44" height="44" fetchpriority="high" />
+              <div>
+                <div class="app-hero-name">Simple Grid</div>
+                <div class="meta-label">Grade Simples na Google Play</div>
+              </div>
+            </div>
+
+            <h1 class="hero-title">A grade certa para desenhar proporções</h1>
+            <p class="hero-sub">
+              Sobrepõe uma grade quadriculada nítida a qualquer foto de referência, ajuste células, cor e opacidade, e exporte em resolução total — sem conceder acesso à galeria inteira
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" id="simplegrid-play-btn" href="https://play.google.com/store/apps/details?id=com.diegobezerra.simplegrid" target="_blank" rel="noopener">
+                <span>Baixar no Google Play</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn" id="simplegrid-privacy-btn" href="privacy-policy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Política de privacidade</span>
+              </a>
+            </div>
+
+            <div class="spec-strip" aria-label="Resumo do aplicativo">
+              <div class="spec-item">
+                <span class="spec-value">1–50%</span>
+                <span class="spec-label">Tamanho da célula</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">1–3</span>
+                <span class="spec-label">Espessura da linha</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">8</span>
+                <span class="spec-label">Idiomas</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">100%</span>
+                <span class="spec-label">Processado no aparelho</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-panel enter enter-d1" aria-label="Demonstração interativa da grade">
+            <div class="demo-head">
+              <span class="demo-status" id="grid-status" aria-live="polite">Grade 8×10 · 12%</span>
+              <button type="button" class="btn btn-sm" id="grid-reset">Redefinir</button>
+            </div>
+
+            <div class="grid-stage" id="grid-stage">
+              <img src="assets/reference.webp" alt="Busto de mármore usado como referência de desenho" width="900" height="1200" fetchpriority="high" />
+              <div class="grid-lines" id="grid-lines" aria-hidden="true"></div>
+            </div>
+
+            <div class="demo-controls">
+              <div class="demo-field">
+                <label for="grid-cell">Tamanho da célula</label>
+                <output id="grid-cell-out" for="grid-cell">12%</output>
+                <input id="grid-cell" type="range" min="1" max="50" step="1" value="12" />
+              </div>
+
+              <div class="demo-field">
+                <label for="grid-thickness">Espessura da linha</label>
+                <output id="grid-thickness-out" for="grid-thickness">1 px</output>
+                <input id="grid-thickness" type="range" min="1" max="3" step="1" value="1" />
+              </div>
+
+              <div class="demo-field">
+                <label for="grid-opacity">Opacidade</label>
+                <output id="grid-opacity-out" for="grid-opacity">55%</output>
+                <input id="grid-opacity" type="range" min="10" max="100" step="5" value="55" />
+              </div>
+
+              <div class="demo-field">
+                <span style="font-size: 13px; color: var(--text-secondary);">Cor da grade</span>
+                <div class="demo-swatches" role="group" aria-label="Cor da grade">
+                  <button type="button" class="demo-swatch" style="--swatch: #ffffff;" data-color="#ffffff" aria-pressed="true" aria-label="Branco"></button>
+                  <button type="button" class="demo-swatch" style="--swatch: #111111;" data-color="#111111" aria-pressed="false" aria-label="Preto"></button>
+                  <button type="button" class="demo-swatch" style="--swatch: #5b9bf5;" data-color="#5b9bf5" aria-pressed="false" aria-label="Azul"></button>
+                  <button type="button" class="demo-swatch" style="--swatch: #e8b347;" data-color="#e8b347" aria-pressed="false" aria-label="Âmbar"></button>
+                  <label class="demo-color-wrap" title="Outra cor">
+                    <input class="demo-color" id="grid-color" type="color" value="#ffffff" aria-label="Escolher outra cor" />
+                  </label>
+                </div>
+              </div>
+
+              <label class="demo-toggle">
+                <input type="checkbox" id="grid-bw" />
+                <span>Modo preto e branco</span>
+              </label>
+            </div>
+
+            <p class="demo-caption">
+              Demonstração interativa. No app, a grade acompanha o zoom e é exportada em resolução total.
+              Referência: busto de mármore em domínio público, The Met.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="recursos-title">Feito para quem desenha a partir de referência</h2>
+          <span class="meta-label">Do esboço ao mural</span>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Célula de 1% a 50%</h3>
+            <p>Ajuste o tamanho da grade pelo deslizador ou pelos botões de passo, sem perder a proporção quadrada.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Espessura de 1 a 3</h3>
+            <p>Escolha linhas finas, médias ou grossas; a espessura escala junto com a imagem exportada.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Opacidade uniforme</h3>
+            <p>A grade é composta em uma camada única: os cruzamentos não escurecem nem criam pontos duplos.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">04</span>
+            <h3>Preto e branco</h3>
+            <p>Alterne para escala de cinza e estude valores, luz e sombra sem a distração da cor.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">05</span>
+            <h3>Zoom e navegação</h3>
+            <p>Amplie olhos, texturas e detalhes pequenos com a grade travada na imagem.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">06</span>
+            <h3>Exportação em resolução total</h3>
+            <p>Salve direto em <code>Pictures/SimpleGrid</code> ou compartilhe pelo menu do Android.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">07</span>
+            <h3>Seletor de fotos privado</h3>
+            <p>O Photo Picker do Android entrega só a imagem escolhida, sem acesso amplo à galeria.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">08</span>
+            <h3>Preferências salvas</h3>
+            <p>Tamanho, espessura, cor e opacidade voltam na próxima sessão, sem reconfigurar tudo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="dentro-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="dentro-title">Por dentro do app</h2>
+          <span class="meta-label">Capturas reais</span>
+        </div>
+
+        <div class="shot-strip">
+          <img src="assets/shot-1.webp" alt="Tela do Simple Grid com grade sobre um retrato e controles de célula" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-2.webp" alt="Tela do Simple Grid com grade e seletor de cor" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-3.webp" alt="Tela do Simple Grid com grade em outra composição" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-4.webp" alt="Tela do Simple Grid em modo preto e branco" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-5.webp" alt="Tela do Simple Grid com exportação em alta resolução" width="1080" height="1920" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="como-title">Como usar</h2>
+          <span class="meta-label">Três passos, sem conta</span>
+        </div>
+
+        <div class="modes-layout">
+          <div class="steps" style="grid-template-columns: 1fr;">
+            <div class="step">
+              <span class="step-num">01</span>
+              <h3>Escolha a foto</h3>
+              <p>Abra uma imagem do aparelho pelo seletor do Android. A permissão é só para a foto escolhida.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">02</span>
+              <h3>Ajuste a grade</h3>
+              <p>Defina o tamanho das células, a espessura, a cor e a opacidade — ou alterne para preto e branco.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">03</span>
+              <h3>Desenhe, salve ou compartilhe</h3>
+              <p>Use a grade como guia, exporte em resolução total para a galeria ou compartilhe com um toque.</p>
+            </div>
+            <div class="disclaimer">
+              <p><strong>Sem conta e sem upload.</strong> A imagem é processada no aparelho e nunca é enviada para a DSB Studio.</p>
+            </div>
+          </div>
+
+          <aside class="panel">
+            <h3>Ficha técnica</h3>
+            <ul class="fact-list" style="margin-top: 16px;">
+                            <li><span>Plataforma</span><span>Android 7.0+</span></li>
+              <li><span>Idiomas</span><span>8</span></li>
+              <li><span>Preço</span><span>Gratuito com anúncios</span></li>
+              <li><span>Conta</span><span>Não exige</span></li>
+              <li><span>Exportação</span><span>Resolução total</span></li>
+            </ul>
+            <p style="margin-top: 16px;">
+              Precisa de ajuda com o aplicativo, uma exportação ou privacidade? Escreva para o suporte.
+            </p>
+            <a class="text-link mono" href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="privacidade-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="privacidade-title">Privacidade e transparência</h2>
+          <span class="meta-label">O que fica no aparelho</span>
+        </div>
+
+        <div class="info-grid">
+          <div class="panel">
+            <h3>Suas fotos ficam com você</h3>
+            <p>
+              O Simple Grid não envia imagens para servidores da DSB Studio. Anúncios e diagnóstico usam os SDKs do Google descritos na política, com consentimento quando exigido.
+            </p>
+            <a class="text-link" href="privacy-policy.html">Ler a política de privacidade</a>
+          </div>
+          <div class="panel">
+            <h3>Idiomas</h3>
+            <p>Português, inglês, espanhol, alemão, francês, italiano, polonês e russo.</p>
+            <a class="text-link mono" href="https://play.google.com/store/apps/details?id=com.diegobezerra.simplegrid" target="_blank" rel="noopener">Google Play</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Pronto para desenhar com proporção?</h2>
+            <p>Baixe o Simple Grid e transforme qualquer referência em uma grade de estudo.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.diegobezerra.simplegrid" target="_blank" rel="noopener">
+              <span>Baixar no Google Play</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn" href="privacy-policy.html">Privacidade</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 DSB Studio</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="privacy-policy.html">Privacidade</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const stage = document.getElementById('grid-stage');
+      const lines = document.getElementById('grid-lines');
+      const cell = document.getElementById('grid-cell');
+      const thickness = document.getElementById('grid-thickness');
+      const opacity = document.getElementById('grid-opacity');
+      const color = document.getElementById('grid-color');
+      const swatches = Array.from(document.querySelectorAll('.demo-swatch'));
+      const bw = document.getElementById('grid-bw');
+      const status = document.getElementById('grid-status');
+      const cellOut = document.getElementById('grid-cell-out');
+      const thicknessOut = document.getElementById('grid-thickness-out');
+      const opacityOut = document.getElementById('grid-opacity-out');
+      const reset = document.getElementById('grid-reset');
+      const defaults = { cell: 12, thickness: 1, opacity: 55, color: '#ffffff', bw: false };
+
+      function paint() {
+        const cellPercent = Number(cell.value);
+        const cellPx = Math.max(4, (stage.clientWidth * cellPercent) / 100);
+        const lineWidth = Number(thickness.value);
+        const alpha = Number(opacity.value) / 100;
+
+        lines.style.setProperty('--grid-cell', cellPx + 'px');
+        lines.style.setProperty('--grid-thickness', lineWidth + 'px');
+        lines.style.setProperty('--grid-opacity', alpha);
+        lines.style.setProperty('--grid-color', color.value);
+        stage.classList.toggle('is-bw', bw.checked);
+
+        cellOut.textContent = cellPercent + '%';
+        thicknessOut.textContent = lineWidth + ' px';
+        opacityOut.textContent = Math.round(alpha * 100) + '%';
+
+        const cols = Math.max(1, Math.round(stage.clientWidth / cellPx));
+        const rows = Math.max(1, Math.round(stage.clientHeight / cellPx));
+        status.textContent = 'Grade ' + cols + '×' + rows + ' · ' + cellPercent + '%';
+
+        swatches.forEach((swatch) => {
+          swatch.setAttribute('aria-pressed', String(swatch.dataset.color.toLowerCase() === color.value.toLowerCase()));
+        });
+      }
+
+      [cell, thickness, opacity].forEach((input) => input.addEventListener('input', paint));
+      color.addEventListener('input', paint);
+      bw.addEventListener('change', paint);
+
+      swatches.forEach((swatch) => {
+        swatch.addEventListener('click', () => {
+          color.value = swatch.dataset.color;
+          paint();
+        });
+      });
+
+      reset.addEventListener('click', () => {
+        cell.value = defaults.cell;
+        thickness.value = defaults.thickness;
+        opacity.value = defaults.opacity;
+        color.value = defaults.color;
+        bw.checked = defaults.bw;
+        paint();
+      });
+
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(paint).observe(stage);
+      } else {
+        window.addEventListener('resize', paint);
+      }
+
+      paint();
+    })();
+  </script>
+</body>
+</html>

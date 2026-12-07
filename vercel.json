@@ -1,5 +1,13 @@
 {
   "cleanUrls": false,
+  "redirects": [
+    { "source": "/posturemaker", "destination": "/prumo/", "permanent": true },
+    { "source": "/posturemaker/:path*", "destination": "/prumo/:path*", "permanent": true },
+    { "source": "/posture-maker", "destination": "/prumo/", "permanent": true },
+    { "source": "/posture-maker/:path*", "destination": "/prumo/:path*", "permanent": true },
+    { "source": "/simple-grid", "destination": "/simplegrid/", "permanent": true },
+    { "source": "/simple-grid/:path*", "destination": "/simplegrid/:path*", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/app-ads.txt",

@@ -3,26 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diego Bezerra — Jogos e aplicativos Android</title>
-  <meta name="description" content="Portal oficial de Diego Bezerra com jogos e aplicativos Android, páginas de produto, políticas de privacidade e suporte." />
-  <link rel="icon" type="image/webp" href="symo/assets/icon.webp" />
+  <title>DSB Studio — Apps Android</title>
+  <meta name="description" content="Portal oficial da DSB Studio com aplicativos Android, páginas de produto, políticas de privacidade e suporte." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DSB Studio — Apps Android" />
+  <meta property="og:description" content="Prumo, Simple Grid e SYMO: aplicativos Android com páginas de produto, privacidade e suporte." />
+  <meta property="og:url" content="https://diegobezerradev.vercel.app/" />
+  <meta property="og:image" content="https://diegobezerradev.vercel.app/prumo/assets/og.png" />
+  <link rel="icon" type="image/png" href="prumo/assets/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DSB Studio",
+    "url": "https://diegobezerradev.vercel.app/",
+    "sameAs": ["https://play.google.com/store/apps/developer?id=DSB+Studio"]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="./" aria-label="Diego Bezerra — início">
-        <span class="pip-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-        <span>Diego Bezerra</span>
+      <a class="brand" href="./" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
-        <a class="nav-link nav-link-secondary" href="#catalogo">Apps</a>
-        <a class="nav-link" href="symo/">SYMO</a>
-        <a class="nav-link" href="symo/privacy-policy.html">Privacidade</a>
-        <a class="nav-link nav-link-secondary" href="mailto:dsouzaduarte@gmail.com">Suporte</a>
+        <a class="nav-link" href="#catalogo">Apps</a>
+        <a class="nav-link nav-link-secondary" href="prumo/">Prumo</a>
+        <a class="nav-link nav-link-secondary" href="simplegrid/">Simple Grid</a>
+        <a class="nav-link nav-link-secondary" href="symo/">SYMO</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
       </nav>
     </div>
   </header>
@@ -36,51 +52,54 @@
               <span class="status-dot" aria-hidden="true"></span>
               <span>Estúdio independente · Android</span>
             </div>
-            <h1 class="hero-title">Jogos e apps Android feitos à mão, sem ruído</h1>
+            <h1 class="hero-title">Apps Android feitos à mão, sem ruído</h1>
             <p class="hero-sub">
-              Catálogo oficial de Diego Bezerra com páginas de produto, documentação de privacidade e suporte direto para cada lançamento na Google Play
+              Catálogo da DSB Studio com páginas de produto, documentação de privacidade e suporte direto para cada lançamento na Google Play
             </p>
             <div class="actions">
-              <a class="btn btn-primary" id="hero-symo-cta" href="symo/">
-                <span>Conhecer o SYMO</span>
+              <a class="btn btn-primary" id="hero-catalog-cta" href="#catalogo">
+                <span>Explorar catálogo</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
-              <a class="btn" id="hero-play-cta" href="https://play.google.com/store/apps/details?id=io.github.diegobezerradev.symo" target="_blank" rel="noopener">
+              <a class="btn" id="hero-play-cta" href="https://play.google.com/store/apps/developer?id=DSB+Studio" target="_blank" rel="noopener">
                 <span>Google Play</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </a>
             </div>
           </div>
 
-          <aside class="showcase-panel enter enter-d1" aria-label="Destaque: SYMO">
+          <aside class="showcase-panel enter enter-d1" aria-label="Destaque: Prumo">
             <div class="showcase-top">
               <div class="app-identity">
-                <img class="app-icon" src="symo/assets/icon.webp" alt="Ícone do jogo SYMO com quatro pads iluminados" width="56" height="56" fetchpriority="high" />
+                <img class="app-icon" src="prumo/assets/icon.png" alt="Ícone do Prumo, monograma P com um ponto mint" width="56" height="56" fetchpriority="high" />
                 <div>
-                  <h2 class="app-name">SYMO</h2>
-                  <p class="app-tagline">Memória, ritmo e luz</p>
+                  <h2 class="app-name">Prumo</h2>
+                  <p class="app-tagline">Avaliação postural por foto</p>
                 </div>
               </div>
-              <span class="meta-label">Android</span>
+              <span class="badge badge-soon"><span class="badge-dot" aria-hidden="true"></span>2.0 em breve</span>
             </div>
 
             <div class="showcase-body">
-              <div class="phone-thumb">
-                <img src="symo/assets/classic.webp" alt="Tela de gameplay do SYMO no modo Clássico com quatro pads luminosos" width="540" height="960" fetchpriority="high" />
+              <div class="phone-thumb phone-thumb-tall">
+                <img src="prumo/assets/shot-editor.webp" alt="Editor do Prumo com pontos anatômicos, grade e ângulos" width="900" height="2000" fetchpriority="high" />
               </div>
               <div class="showcase-details">
                 <p>
-                  Observe a sequência de luz e som, repita no ritmo certo e avance por seis modos sem precisar de conta ou conexão.
+                  Transforme uma foto em uma avaliação postural com pontos anatômicos, ângulos automáticos, laudo em PDF e comparação de evolução — tudo no aparelho.
                 </p>
                 <ul class="fact-list">
-                  <li><span>Modos</span><span>6</span></li>
-                  <li><span>Temas visuais</span><span>7</span></li>
-                  <li><span>Pacotes de som</span><span>4</span></li>
-                  <li><span>Idiomas</span><span>PT · EN · ES</span></li>
+                  <li><span>Vistas</span><span>4</span></li>
+                  <li><span>Laudo</span><span>PDF A4</span></li>
+                  <li><span>Comparação</span><span>Por medida</span></li>
+                  <li><span>Dados</span><span>No aparelho</span></li>
                 </ul>
                 <div class="actions">
-                  <a class="btn btn-sm" href="symo/">Detalhes</a>
-                  <a class="btn btn-sm" href="symo/privacy-policy.html">Privacidade</a>
+                  <a class="btn btn-sm" href="prumo/">Detalhes</a>
+                  <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.diegobezerra.posture" target="_blank" rel="noopener">
+                    <span>Google Play</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
                 </div>
               </div>
             </div>
@@ -93,11 +112,59 @@
       <div class="wrap">
         <div class="section-head">
           <h2 class="section-title" id="catalogo-title">Catálogo</h2>
-          <span class="meta-label">1 aplicativo publicado</span>
+          <span class="meta-label">3 aplicativos</span>
         </div>
 
         <div class="catalog-list">
-          <!-- Para adicionar um novo app/jogo, duplique este bloco .catalog-row e crie uma pasta /<slug>/ -->
+          <article class="catalog-row">
+            <div class="app-identity">
+              <img class="app-icon app-icon-sm" src="prumo/assets/icon.png" alt="Ícone do Prumo" width="40" height="40" loading="lazy" />
+              <div>
+                <div class="catalog-title-row">
+                  <h3 class="app-name" style="font-size: 15px; line-height: 20px;">Prumo</h3>
+                  <span class="badge badge-soon"><span class="badge-dot" aria-hidden="true"></span>2.0 em breve</span>
+                </div>
+                <p class="app-tagline">Avaliação postural e laudo clínico</p>
+              </div>
+            </div>
+
+            <div class="catalog-meta">
+              <span class="meta-label">Android 7.0+ · Gratuito com anúncios</span>
+            </div>
+
+            <div class="catalog-actions">
+              <a class="btn btn-sm" href="prumo/">Página</a>
+              <a class="btn btn-sm" href="prumo/privacy-policy.html" target="_blank" rel="noopener">Privacidade</a>
+              <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.diegobezerra.posture" target="_blank" rel="noopener">
+                <span>Play Store</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="catalog-row">
+            <div class="app-identity">
+              <img class="app-icon app-icon-sm" src="simplegrid/assets/icon.png" alt="Ícone do Simple Grid, grade azul 5 por 5" width="40" height="40" loading="lazy" />
+              <div>
+                <h3 class="app-name" style="font-size: 15px; line-height: 20px;">Simple Grid</h3>
+                <p class="app-tagline">Grade de desenho para artistas</p>
+              </div>
+            </div>
+
+            <div class="catalog-meta">
+              <span class="meta-label">Android 7.0+ · Gratuito com anúncios</span>
+            </div>
+
+            <div class="catalog-actions">
+              <a class="btn btn-sm" href="simplegrid/">Página</a>
+              <a class="btn btn-sm" href="simplegrid/privacy-policy.html" target="_blank" rel="noopener">Privacidade</a>
+              <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.diegobezerra.simplegrid" target="_blank" rel="noopener">
+                <span>Play Store</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
           <article class="catalog-row">
             <div class="app-identity">
               <img class="app-icon app-icon-sm" src="symo/assets/icon.webp" alt="Ícone do SYMO" width="40" height="40" loading="lazy" />
@@ -108,7 +175,6 @@
             </div>
 
             <div class="catalog-meta">
-              <span class="meta-label">io.github.diegobezerradev.symo</span>
               <span class="meta-label">Android 8.0+ · Gratuito com SYMO PRO</span>
             </div>
 
@@ -136,9 +202,9 @@
           <div class="panel">
             <h3>Atendimento por e-mail</h3>
             <p>
-              Dúvidas sobre compras no Google Play, restauração do SYMO PRO, relatos de erro ou solicitações relacionadas à privacidade são respondidos diretamente pelo desenvolvedor.
+              Dúvidas sobre compras no Google Play, relatos de erro, sugestões ou solicitações relacionadas à privacidade dos aplicativos da DSB Studio são respondidas diretamente pelo desenvolvedor.
             </p>
-            <a class="text-link mono" href="mailto:dsouzaduarte@gmail.com">dsouzaduarte@gmail.com</a>
+            <a class="text-link mono" href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>
           </div>
 
           <div class="panel">
@@ -155,12 +221,13 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>&copy; 2026 Diego Bezerra</span>
+      <span>&copy; 2026 DSB Studio</span>
       <div class="footer-links">
+        <a href="prumo/">Prumo</a>
+        <a href="simplegrid/">Simple Grid</a>
         <a href="symo/">SYMO</a>
-        <a href="symo/privacy-policy.html">Privacidade</a>
         <a href="app-ads.txt" class="mono">app-ads.txt</a>
-        <a href="mailto:dsouzaduarte@gmail.com">Contato</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Contato</a>
       </div>
     </div>
   </footer>

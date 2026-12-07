@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prumo — Avaliação postural por foto para Android | DSB Studio</title>
+  <meta name="description" content="Prumo transforma uma foto em uma avaliação postural: pontos anatômicos, ângulos automáticos, laudo em PDF e comparação de evolução, tudo no aparelho." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/prumo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prumo — Avaliação postural por foto" />
+  <meta property="og:description" content="Pontos anatômicos, medidas automáticas, laudo em PDF e comparação de evolução. A versão 2.0 do Posture Maker chega em breve." />
+  <meta property="og:url" content="https://diegobezerradev.vercel.app/prumo/" />
+  <meta property="og:image" content="https://diegobezerradev.vercel.app/prumo/assets/og.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Prumo",
+    "alternateName": "Posture Maker",
+    "operatingSystem": "Android",
+    "applicationCategory": "HealthApplication",
+    "description": "Photo-based postural assessment with anatomical landmarks, automatic measures, PDF reports and evolution comparison, processed on the device.",
+    "url": "https://diegobezerradev.vercel.app/prumo/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.diegobezerra.posture",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "publisher": { "@type": "Organization", "name": "DSB Studio" }
+  }
+  </script>
+</head>
+<body data-app="prumo">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./" aria-current="page">Prumo</a>
+        <a class="nav-link" href="privacy-policy.html">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="enter">
+            <div class="app-hero-kicker">
+              <div class="prumo-lockup">
+                <img src="assets/symbol.svg" alt="" width="40" height="40" fetchpriority="high" />
+                <span>Prumo</span>
+              </div>
+              <div>
+                <div class="meta-label">Avaliação postural · Android</div>
+                <span class="badge badge-soon" style="margin-top: 6px;"><span class="badge-dot" aria-hidden="true"></span>2.0 em breve</span>
+              </div>
+            </div>
+
+            <h1 class="hero-title">Postura, medida com clareza</h1>
+            <p class="hero-sub">
+              Avaliação postural por foto para fisioterapeutas, educadores físicos, personal trainers e estudantes: pontos anatômicos, ângulos automáticos, laudo em PDF e comparação de evolução — tudo no aparelho
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" id="prumo-play-btn" href="https://play.google.com/store/apps/details?id=com.diegobezerra.posture" target="_blank" rel="noopener">
+                <span>Ver na Google Play</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn" id="prumo-privacy-btn" href="privacy-policy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Política de privacidade</span>
+              </a>
+            </div>
+
+            <p class="app-note">
+              <strong>O Prumo é a evolução do Posture Maker.</strong> A versão 2.0 chega em breve à Google Play com novo nome, novo ícone e comparação de evolução. O pacote é o mesmo.
+            </p>
+
+            <div class="spec-strip" aria-label="Resumo do aplicativo">
+              <div class="spec-item">
+                <span class="spec-value">4</span>
+                <span class="spec-label">Vistas anatômicas</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">14+</span>
+                <span class="spec-label">Pontos por vista</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">PDF</span>
+                <span class="spec-label">Laudo A4</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">100%</span>
+                <span class="spec-label">No aparelho</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-panel enter enter-d1" aria-label="Demonstração interativa de medição postural">
+            <div class="demo-head">
+              <span class="demo-status">Inclinação dos ombros</span>
+              <button type="button" class="btn btn-sm" id="measure-reset">Redefinir</button>
+            </div>
+
+            <div class="measure-stage" id="measure-stage">
+              <img class="measure-photo" src="assets/model-front.webp" alt="Modelo em vista anterior usado na demonstração de medição" width="876" height="1173" fetchpriority="high" />
+              <div class="measure-axis" aria-hidden="true"></div>
+              <div class="measure-line" id="measure-line" aria-hidden="true"></div>
+              <button type="button" class="measure-point" id="point-left" aria-label="Ombro esquerdo. Arraste ou use as setas para ajustar." aria-valuetext="38 por cento da largura, 26 por cento da altura"></button>
+              <button type="button" class="measure-point" id="point-right" aria-label="Ombro direito. Arraste ou use as setas para ajustar." aria-valuetext="62 por cento da largura, 26 por cento da altura"></button>
+            </div>
+
+            <div class="measure-readout" aria-live="polite">
+              <div class="measure-stat">
+                <span>Inclinação</span>
+                <strong id="measure-deg">0,0°</strong>
+              </div>
+              <div class="measure-stat">
+                <span>Classificação</span>
+                <strong class="measure-class" id="measure-class" data-level="normal">Normal</strong>
+              </div>
+            </div>
+
+            <p class="demo-caption">
+              Demonstração ilustrativa: arraste os dois pontos ou use as setas do teclado. No app, os pontos são anatômicos, as margens são configuráveis e cada medida é classificada com a referência clínica do profissional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="recursos-title">Da avaliação ao acompanhamento</h2>
+          <span class="meta-label">Pensado para a rotina clínica</span>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Pacientes e histórico</h3>
+            <p>Cadastre pacientes e mantenha cada avaliação vinculada a ele. Avaliações sem paciente também ficam salvas.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Quatro vistas com lupa</h3>
+            <p>Anterior, posterior, lateral esquerda e direita, com posicionamento preciso e lupa integrada.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Medidas automáticas</h3>
+            <p>Ângulos, desvios e margens recalculados enquanto você move os pontos, com classificação normal, moderada ou grave.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">04</span>
+            <h3>Causas e consequências</h3>
+            <p>Para cada medida alterada, veja os achados que apoiam a explicação e o plano de acompanhamento.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">05</span>
+            <h3>Laudo em PDF A4</h3>
+            <p>Foto anotada, tabela completa de medidas, achados e observações, com nome profissional, clínica e logo.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">06</span>
+            <h3>Comparação de evolução</h3>
+            <p>Compare duas avaliações do mesmo paciente e da mesma vista, com a variação em graus e um gráfico por medida.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">07</span>
+            <h3>IA opcional no aparelho</h3>
+            <p>Estime os pontos automaticamente com modelos leve, balanceado ou de alta precisão, baixados só se você ativar.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">08</span>
+            <h3>Privacidade desde o projeto</h3>
+            <p>Fotos, pacientes e laudos ficam no aparelho e são excluídos do backup do Android. Sem conta e sem servidor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="telas-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="telas-title">Do editor ao laudo</h2>
+          <span class="meta-label">Capturas reais · versão 2.0</span>
+        </div>
+
+        <div class="modes-layout">
+          <div>
+            <p style="font-size: 16px; line-height: 26px; color: var(--text-secondary); max-width: 46ch;">
+              A avaliação abre em um perfil neutro e você ajusta apenas o que a postura do paciente mostra.
+              As medidas acompanham cada movimento, e o resultado guarda a foto, os pontos e a classificação do
+              momento em que foi salvo.
+            </p>
+            <ul class="fact-list" style="margin-top: 24px;">
+              <li><span>Editor</span><span>Lupa, grade e pontos anatômicos</span></li>
+              <li><span>Resultado</span><span>Medidas, achados e observações</span></li>
+              <li><span>Comparação</span><span>Antes, depois e Δ em graus</span></li>
+            </ul>
+            <div class="disclaimer" style="margin-top: 24px;">
+              <p><strong>Laudo gerado offline.</strong> O PDF é montado no aparelho e compartilhado por você pelo menu do Android.</p>
+            </div>
+          </div>
+
+          <div class="shot-wrap">
+            <div class="shot-frame">
+              <img id="prumo-shot" src="assets/shot-editor.webp" alt="Editor do Prumo com pontos anatômicos, grade e ângulos" width="900" height="2000" loading="lazy" />
+              <div class="mode-tabs" role="tablist" aria-label="Capturas de tela do Prumo">
+                <button type="button" class="mode-tab" role="tab" aria-selected="true" data-src="assets/shot-editor.webp" data-alt="Editor do Prumo com pontos anatômicos, grade e ângulos">Editor</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-src="assets/shot-result.webp" data-alt="Resultado do Prumo com medidas classificadas e ações de laudo">Resultado</button>
+                <button type="button" class="mode-tab" role="tab" aria-selected="false" data-src="assets/shot-comparison.webp" data-alt="Comparação de duas avaliações do Prumo com tabela e gráfico">Comparação</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="ficha-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="ficha-title">Ficha técnica e aviso</h2>
+          <span class="meta-label">Transparência</span>
+        </div>
+
+        <div class="modes-layout">
+          <div>
+            <div class="disclaimer">
+              <p>
+                <strong>O Prumo não é um dispositivo médico.</strong> É uma ferramenta educacional e de apoio
+                profissional; não diagnostica, trata, cura ou previne condições de saúde. Decisões clínicas devem
+                ser tomadas por um profissional qualificado.
+              </p>
+            </div>
+            <p class="app-note">
+              <strong>Renomeação:</strong> o Prumo é a evolução do Posture Maker. A versão 2.0 mantém o mesmo pacote e atualiza nome, ícone, fluxo clínico e comparação de evolução.
+            </p>
+            <p class="app-note">
+              <strong>Privacidade:</strong> dados clínicos ficam no aparelho, fora do backup do Android. A política
+              detalha anúncios, diagnóstico e os direitos previstos na LGPD e no GDPR.
+            </p>
+          </div>
+
+          <aside class="panel">
+            <h3>Ficha técnica</h3>
+            <ul class="fact-list" style="margin-top: 16px;">
+                            <li><span>Plataforma</span><span>Android 7.0+</span></li>
+              <li><span>Idiomas</span><span>PT-BR · EN</span></li>
+              <li><span>Versão</span><span>2.0 · em breve</span></li>
+              <li><span>Preço</span><span>Gratuito com anúncios</span></li>
+              <li><span>Conta</span><span>Não exige</span></li>
+              <li><span>Dados</span><span>No aparelho</span></li>
+            </ul>
+            <p style="margin-top: 16px;">
+              Precisa de ajuda com o aplicativo, uma avaliação ou privacidade? Escreva para o suporte.
+            </p>
+            <a class="text-link mono" href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Transforme cada foto em uma avaliação clara</h2>
+            <p>Conheça o Prumo na Google Play. A versão 2.0 chega em breve.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.diegobezerra.posture" target="_blank" rel="noopener">
+              <span>Ver na Google Play</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn" href="privacy-policy.html">Privacidade</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 DSB Studio</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="privacy-policy.html">Privacidade</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const stage = document.getElementById('measure-stage');
+      const line = document.getElementById('measure-line');
+      const left = document.getElementById('point-left');
+      const right = document.getElementById('point-right');
+      const degEl = document.getElementById('measure-deg');
+      const classEl = document.getElementById('measure-class');
+      const reset = document.getElementById('measure-reset');
+      const defaults = {
+        left: { x: 37, y: 26 },
+        right: { x: 64, y: 26 }
+      };
+      const state = {
+        left: { ...defaults.left },
+        right: { ...defaults.right }
+      };
+
+      function clamp(value, min, max) {
+        return Math.min(max, Math.max(min, value));
+      }
+
+      function place(el, point) {
+        el.style.left = point.x + '%';
+        el.style.top = point.y + '%';
+        el.setAttribute('aria-valuetext', Math.round(point.x) + ' por cento da largura, ' + Math.round(point.y) + ' por cento da altura');
+      }
+
+      function formatDegrees(value) {
+        return value.toFixed(1).replace('.', ',') + '°';
+      }
+
+      function render() {
+        place(left, state.left);
+        place(right, state.right);
+
+        const rect = stage.getBoundingClientRect();
+        const x1 = (state.left.x / 100) * rect.width;
+        const y1 = (state.left.y / 100) * rect.height;
+        const x2 = (state.right.x / 100) * rect.width;
+        const y2 = (state.right.y / 100) * rect.height;
+        const dx = x2 - x1;
+        const dy = y2 - y1;
+        const distance = Math.hypot(dx, dy);
+        const rawAngle = Math.atan2(dy, dx) * 180 / Math.PI;
+        const incline = distance === 0 ? 0 : Math.abs(rawAngle);
+        const angle = incline > 90 ? 180 - incline : incline;
+        const normalized = angle < 0.05 ? 0 : angle;
+
+        line.style.left = x1 + 'px';
+        line.style.top = y1 + 'px';
+        line.style.width = distance + 'px';
+        line.style.transform = 'rotate(' + rawAngle + 'deg)';
+
+        degEl.textContent = formatDegrees(normalized);
+        let level = 'normal';
+        let label = 'Normal';
+        if (normalized >= 4) {
+          level = 'severe';
+          label = 'Grave';
+        } else if (normalized >= 2) {
+          level = 'moderate';
+          label = 'Moderado';
+        }
+        classEl.dataset.level = level;
+        classEl.textContent = label;
+      }
+
+      let active = null;
+
+      function moveFromEvent(event) {
+        if (!active) return;
+        const rect = stage.getBoundingClientRect();
+        const point = state[active];
+        point.x = clamp(((event.clientX - rect.left) / rect.width) * 100, 4, 96);
+        point.y = clamp(((event.clientY - rect.top) / rect.height) * 100, 4, 96);
+        render();
+      }
+
+      [left, right].forEach((handle) => {
+        handle.addEventListener('pointerdown', (event) => {
+          active = handle.id === 'point-left' ? 'left' : 'right';
+          handle.setPointerCapture(event.pointerId);
+          event.preventDefault();
+        });
+        handle.addEventListener('pointermove', moveFromEvent);
+        handle.addEventListener('pointerup', (event) => {
+          active = null;
+          handle.releasePointerCapture(event.pointerId);
+        });
+        handle.addEventListener('pointercancel', () => { active = null; });
+
+        handle.addEventListener('keydown', (event) => {
+          const step = event.shiftKey ? 2 : 0.5;
+          const point = state[handle.id === 'point-left' ? 'left' : 'right'];
+          let handled = true;
+          if (event.key === 'ArrowLeft') point.x = clamp(point.x - step, 4, 96);
+          else if (event.key === 'ArrowRight') point.x = clamp(point.x + step, 4, 96);
+          else if (event.key === 'ArrowUp') point.y = clamp(point.y - step, 4, 96);
+          else if (event.key === 'ArrowDown') point.y = clamp(point.y + step, 4, 96);
+          else handled = false;
+          if (handled) {
+            event.preventDefault();
+            render();
+          }
+        });
+      });
+
+      reset.addEventListener('click', () => {
+        state.left = { ...defaults.left };
+        state.right = { ...defaults.right };
+        render();
+      });
+
+      if ('ResizeObserver' in window) {
+        new ResizeObserver(render).observe(stage);
+      } else {
+        window.addEventListener('resize', render);
+      }
+
+      render();
+
+      const shot = document.getElementById('prumo-shot');
+      const tabs = Array.from(document.querySelectorAll('.mode-tab'));
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => t.setAttribute('aria-selected', 'false'));
+          tab.setAttribute('aria-selected', 'true');
+          shot.src = tab.dataset.src;
+          shot.alt = tab.dataset.alt;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

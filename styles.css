@@ -1346,6 +1346,18 @@ body[data-app="simplegrid"] .badge-soon {
   border-color: rgba(91, 155, 245, 0.42);
 }
 
+.badge-live {
+  border-color: rgba(76, 195, 138, 0.42);
+  background-color: rgba(76, 195, 138, 0.14);
+  color: var(--positive);
+}
+
+body[data-app="prumo"] .badge-live {
+  border-color: rgba(58, 224, 126, 0.42);
+  background-color: var(--accent-dim);
+  color: var(--accent);
+}
+
 .badge-dot {
   width: 5px;
   height: 5px;

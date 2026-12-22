@@ -199,7 +199,7 @@ a {
   }
 }
 
-@media (min-width: 680px) {
+@media (min-width: 760px) {
   .nav-link-secondary {
     display: inline-flex;
   }
@@ -1229,6 +1229,41 @@ body[data-app="shootsheet"] :focus-visible {
 body[data-app="shootsheet"] .text-link:hover {
   color: var(--accent);
   border-color: var(--accent);
+}
+
+body[data-app="danceflow"] {
+  --bg-deep: #07060a;
+  --bg: #0b0a0f;
+  --surface: #131118;
+  --surface-raised: #1c1922;
+  --surface-hover: #26222d;
+  --accent: #ff6fb5;
+  --accent-dim: rgba(255, 111, 181, 0.14);
+  --btn-primary-bg: #ff6fb5;
+  --btn-primary-fg: #180a12;
+  --btn-primary-hover: #ff95c9;
+  background-color: var(--bg);
+}
+
+html:has(body[data-app="danceflow"]) {
+  background-color: #0b0a0f;
+}
+
+body[data-app="danceflow"] .site-header {
+  background-color: rgba(11, 10, 15, 0.9);
+}
+
+body[data-app="danceflow"] :focus-visible {
+  outline-color: var(--accent);
+}
+
+body[data-app="danceflow"] .text-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+body[data-app="danceflow"] .badge-soon {
+  border-color: rgba(255, 111, 181, 0.42);
 }
 
 body[data-app="prumo"] {

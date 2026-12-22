@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DanceFlow — Aprenda coreografia um trecho de cada vez | DSB Studio</title>
+  <meta name="description" content="DanceFlow divide um vídeo de dança em seções e repete cada uma em loop, mais devagar e com pausa entre as repetições. Modo espelho, edição precisa e tudo salvo no aparelho." />
+  <link rel="canonical" href="https://diegobezerradev.vercel.app/danceflow/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DanceFlow — Aprenda coreografia" />
+  <meta property="og:description" content="Divida um vídeo de dança em seções e pratique cada uma em loop, mais devagar, até pegar. Sem conta e com seus vídeos no aparelho." />
+  <meta property="og:url" content="https://diegobezerradev.vercel.app/danceflow/" />
+  <meta property="og:image" content="https://diegobezerradev.vercel.app/danceflow/assets/og.png" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DanceFlow",
+    "operatingSystem": "Android",
+    "applicationCategory": "SportsApplication",
+    "softwareVersion": "0.3.0",
+    "description": "Learn choreography from any video, one section at a time: split a dance video into named sections and loop each one slower with a pause between repetitions.",
+    "url": "https://diegobezerradev.vercel.app/danceflow/",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "publisher": { "@type": "Organization", "name": "DSB Studio" }
+  }
+  </script>
+</head>
+<body data-app="danceflow">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="DSB Studio — início">
+        <span class="studio-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>DSB Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link nav-link-secondary" href="../#catalogo">Apps</a>
+        <a class="nav-link" href="./" aria-current="page">DanceFlow</a>
+        <a class="nav-link" href="privacy-policy.html">Privacidade</a>
+        <a class="nav-link nav-link-secondary" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="enter">
+            <div class="app-hero-kicker">
+              <img class="app-icon" src="assets/icon.png" alt="Ícone do DanceFlow, onda rosa sobre fundo escuro" width="44" height="44" fetchpriority="high" />
+              <div>
+                <div class="app-hero-name">DanceFlow</div>
+                <div class="meta-label">Aprenda coreografia · Android</div>
+                <span class="badge badge-soon" style="margin-top: 6px;"><span class="badge-dot" aria-hidden="true"></span>Em breve na Google Play</span>
+              </div>
+            </div>
+
+            <h1 class="hero-title">Aprenda coreografia, um trecho de cada vez</h1>
+            <p class="hero-sub">
+              Importe um vídeo de dança, divida em seções com nome e repita a que você está treinando — mais devagar e com pausa entre as repetições, até pegar
+            </p>
+
+            <div class="actions">
+              <a class="btn btn-primary" id="danceflow-privacy-btn" href="privacy-policy.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Política de privacidade</span>
+              </a>
+              <a class="btn" href="mailto:diegobezerra.dev@gmail.com">
+                <span>Falar com o suporte</span>
+              </a>
+            </div>
+
+            <p class="app-note">
+              <strong>Em testes finais antes do lançamento.</strong> O DanceFlow será publicado na Google Play em breve, gratuito e com anúncios.
+            </p>
+
+            <div class="spec-strip" aria-label="Resumo do aplicativo">
+              <div class="spec-item">
+                <span class="spec-value">0,25×–1,5×</span>
+                <span class="spec-label">Velocidade</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">1–5 s</span>
+                <span class="spec-label">Pausa entre loops</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">0,1 s</span>
+                <span class="spec-label">Precisão dos limites</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-value">100%</span>
+                <span class="spec-label">No aparelho</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="shot-wrap enter enter-d1" aria-label="Captura do modo Praticar do DanceFlow">
+            <div class="shot-frame">
+              <img src="assets/shot-practice.webp" alt="Tela de prática do DanceFlow com vídeo em loop, linha do tempo com seções e controles de velocidade e pausa" width="1080" height="1920" fetchpriority="high" />
+            </div>
+            <p class="demo-caption">Captura real · modo Praticar com loop e velocidade reduzida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="recursos-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="recursos-title">Da importação à prática</h2>
+          <span class="meta-label">Feito para quem treina em casa ou no estúdio</span>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Importe e divida</h3>
+            <p>Traga um vídeo do celular ou tablet, adicione seções no ponto atual, renomeie, reordene e ajuste início e fim.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Linha do tempo ampliável</h3>
+            <p>Quadros de prévia mostram o vídeo inteiro e cada seção. Toque para selecionar, arraste para navegar e use o zoom.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Limites precisos</h3>
+            <p>Mova cada limite em passos de 0,1 segundo ou use o ponto atual do vídeo, com desfazer e refazer em qualquer edição.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">04</span>
+            <h3>Pratique uma seção</h3>
+            <p>Repita a seção quantas vezes precisar, siga a sua própria ordem ou reproduza o vídeo inteiro.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">05</span>
+            <h3>Velocidade natural</h3>
+            <p>De 0,25× a 1,5× com predefinições rápidas. O tom é preservado, então a música continua soando como música.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">06</span>
+            <h3>Pausa e modo espelho</h3>
+            <p>Coloque uma pausa de 1 a 5 segundos entre as repetições e inverta o vídeo para acompanhar como em um espelho de estúdio.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">07</span>
+            <h3>Edite e pré-visualize</h3>
+            <p>Alterne entre Praticar e Editar sem perder a posição, veja a seção em loop e comece a praticar com um toque.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">08</span>
+            <h3>Guarde e compartilhe</h3>
+            <p>Suas divisões ficam salvas no aparelho, sem conta. Exporte uma divisão ou um pacote com o vídeo para enviar a alguém.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="dentro-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="dentro-title">Por dentro do app</h2>
+          <span class="meta-label">Capturas reais · tema escuro</span>
+        </div>
+
+        <div class="shot-strip">
+          <img src="assets/shot-practice.webp" alt="Modo Praticar com vídeo em loop, linha do tempo e controles de velocidade e pausa" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-sections.webp" alt="Lista de seções da coreografia com tempos de início e fim" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-library.webp" alt="Biblioteca do DanceFlow com coreografias salvas e botão de importar vídeo" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-edit.webp" alt="Modo Editar com linha do tempo ampliada, seção selecionada e controles de limite" width="1080" height="1920" loading="lazy" />
+          <img src="assets/shot-landscape.webp" alt="Tela de prática do DanceFlow na horizontal, com vídeo à esquerda e controles à direita" width="1920" height="1080" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="como-title">Como usar</h2>
+          <span class="meta-label">Três passos, sem conta</span>
+        </div>
+
+        <div class="modes-layout">
+          <div class="steps" style="grid-template-columns: 1fr;">
+            <div class="step">
+              <span class="step-num">01</span>
+              <h3>Importe seu vídeo</h3>
+              <p>Escolha um vídeo de dança do celular ou tablet. O DanceFlow não inclui vídeos: você traz os seus.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">02</span>
+              <h3>Divida em seções</h3>
+              <p>Adicione seções no ponto atual, renomeie, reordene e ajuste os limites com precisão de 0,1 segundo.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">03</span>
+              <h3>Pratique em loop</h3>
+              <p>Repita a seção mais devagar, com pausa entre as repetições e, se quiser, com o modo espelho ligado.</p>
+            </div>
+            <div class="disclaimer">
+              <p><strong>Seus vídeos ficam no aparelho.</strong> As coreografias são salvas localmente, sem conta e sem servidor da DSB Studio.</p>
+            </div>
+          </div>
+
+          <aside class="panel">
+            <h3>Ficha técnica</h3>
+            <ul class="fact-list" style="margin-top: 16px;">
+              <li><span>Plataforma</span><span>Android 8.0+</span></li>
+              <li><span>Idiomas</span><span>PT-BR · EN</span></li>
+              <li><span>Versão</span><span>0.3.0</span></li>
+              <li><span>Preço</span><span>Gratuito com anúncios</span></li>
+              <li><span>Conta</span><span>Não exige</span></li>
+              <li><span>Dados</span><span>No aparelho</span></li>
+            </ul>
+            <p style="margin-top: 16px;">
+              Precisa de ajuda com o aplicativo ou tem uma dúvida sobre privacidade? Escreva para o suporte.
+            </p>
+            <a class="text-link mono" href="mailto:diegobezerra.dev@gmail.com">diegobezerra.dev@gmail.com</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="privacidade-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="privacidade-title">Privacidade e transparência</h2>
+          <span class="meta-label">O que fica no aparelho</span>
+        </div>
+
+        <div class="info-grid">
+          <div class="panel">
+            <h3>Seus vídeos ficam com você</h3>
+            <p>
+              Coreografias, seções e notas ficam no aparelho. Os vídeos nunca são enviados à DSB Studio: só saem do aparelho se você exportar um pacote e compartilhar.
+            </p>
+            <a class="text-link" href="privacy-policy.html">Ler a política de privacidade</a>
+          </div>
+          <div class="panel">
+            <h3>Anúncios e diagnóstico</h3>
+            <p>
+              O app usa Google AdMob com consentimento UMP quando exigido e Firebase Crashlytics para relatórios de falha anônimos, que nunca incluem seus vídeos, títulos ou nomes de arquivos.
+            </p>
+            <a class="text-link" href="privacy-policy.html">Ver detalhes na política</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Pronto para aprender aquela coreografia?</h2>
+            <p>O DanceFlow chega em breve à Google Play. Enquanto isso, conheça a política de privacidade.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="privacy-policy.html">Política de privacidade</a>
+            <a class="btn" href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 DSB Studio</span>
+      <div class="footer-links">
+        <a href="../">Portal</a>
+        <a href="privacy-policy.html">Privacidade</a>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="mailto:diegobezerra.dev@gmail.com">Suporte</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

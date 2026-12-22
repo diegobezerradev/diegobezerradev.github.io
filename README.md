@@ -12,6 +12,8 @@ styles.css                     Shared design system and demos
 prumo/                         Prumo product page + privacy policy
 simplegrid/                    Simple Grid product page + privacy policy
 symo/                          SYMO product page + privacy policy
+shootsheet/                    ShootSheet product page + privacy policy
+danceflow/                     DanceFlow product page + privacy policy
 app-ads.txt                    Authorized ad sellers (root requirement)
 sitemap.xml, robots.txt        SEO
 ```

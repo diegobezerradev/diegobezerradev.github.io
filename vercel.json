@@ -13,7 +13,11 @@
     { "source": "/shoot-sheet", "destination": "/shootsheet/", "permanent": true },
     { "source": "/shoot-sheet/", "destination": "/shootsheet/", "permanent": true },
     { "source": "/shoot-sheet/:path*", "destination": "/shootsheet/:path*", "permanent": true },
-    { "source": "/shootsheet/privacy", "destination": "/shootsheet/privacy-policy.html", "permanent": true }
+    { "source": "/shootsheet/privacy", "destination": "/shootsheet/privacy-policy.html", "permanent": true },
+    { "source": "/dance-flow", "destination": "/danceflow/", "permanent": true },
+    { "source": "/dance-flow/", "destination": "/danceflow/", "permanent": true },
+    { "source": "/dance-flow/:path*", "destination": "/danceflow/:path*", "permanent": true },
+    { "source": "/danceflow/privacy", "destination": "/danceflow/privacy-policy.html", "permanent": true }
   ],
   "headers": [
     {
